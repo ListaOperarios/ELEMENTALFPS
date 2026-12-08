@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18d4a911249e980459b40fbfd7ca3d4d, type: 3}
+  m_Name: "Embestida Acu\xE1tica"
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Habilidad
+  datos:
+    nombre: "Embestida Acu\xE1tica"
+    elemental: Alca
+    clase: Normal
+    cargasRonda: 1
+    costeDefinitivaPuntos: 0
+    comportamiento: "Protecci\xF3n rompible alrededor del cuerpo. Puede disparar con dispersi\xF3n de movimiento. El primer impacto inflige da\xF1o, empuja y aturde. Romper la protecci\xF3n deja el movimiento restante."
+    parametros:
+    - entidad: "Embestida Acu\xE1tica"
+      clave: duracion_maxima
+      unidad: s
+      estado: Prueba
+      valor: 1.25
+    - entidad: "Embestida Acu\xE1tica"
+      clave: absorcion_vida_maxima
+      unidad: '%'
+      estado: Prueba
+      valor: 30
+    - entidad: "Embestida Acu\xE1tica"
+      clave: aturdimiento_choque
+      unidad: s
+      estado: Prueba
+      valor: 0.4
+    - entidad: "Embestida Acu\xE1tica"
+      clave: velocidad_adicional
+      unidad: '%'
+      estado: Prueba
+      valor: 25
+    - entidad: "Embestida Acu\xE1tica"
+      clave: "da\xF1o_choque"
+      unidad: PV
+      estado: Prueba
+      valor: 105
+    - entidad: "Embestida Acu\xE1tica"
+      clave: empuje
+      unidad: m
+      estado: Prueba
+      valor: 1.4
+    pendientes: []

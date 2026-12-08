@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ad975cf555b12440b46d806f7f7f742, type: 3}
+  m_Name: Lanzagranadas
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Arma
+  datos:
+    nombre: Lanzagranadas
+    elemental: Averno
+    danioBasePV: 295
+    cadenciaDisparosS: 1.15
+    apuntadoS: 0.34
+    recargaS: 2.8
+    alcanceOptimoM: 24
+    cargadorDisparos: 5
+    reservaDisparos: 20
+    tieneMultiplicadorCabeza: 0
+    multiplicadorCabeza: 0
+    parametros:
+    - entidad: Lanzagranadas
+      clave: radio_explosion
+      unidad: m
+      estado: Prueba
+      valor: 2.2
+    - entidad: Lanzagranadas
+      clave: "da\xF1o_borde_explosion"
+      unidad: "% del m\xE1ximo"
+      estado: Prueba
+      valor: 50
+    - entidad: Lanzagranadas
+      clave: radio_fuego
+      unidad: m
+      estado: Prueba
+      valor: 1.8
+    - entidad: Lanzagranadas
+      clave: duracion_fuego
+      unidad: s
+      estado: Prueba
+      valor: 3
+    - entidad: Lanzagranadas
+      clave: intervalo_pulso
+      unidad: s
+      estado: Prueba
+      valor: 0.5
+    - entidad: Lanzagranadas
+      clave: "da\xF1o_por_pulso"
+      unidad: PV
+      estado: Prueba
+      valor: 20
+    - entidad: Lanzagranadas
+      clave: alcance_maximo_proyectil
+      unidad: m
+      estado: Prueba
+      valor: 32
+    pendientes:
+    - clave: velocidad_proyectil
+      estado: PENDIENTE
+    - clave: activacion_explosion
+      estado: PENDIENTE

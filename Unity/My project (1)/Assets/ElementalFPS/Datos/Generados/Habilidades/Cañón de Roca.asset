@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18d4a911249e980459b40fbfd7ca3d4d, type: 3}
+  m_Name: "Ca\xF1\xF3n de Roca"
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Habilidad
+  datos:
+    nombre: "Ca\xF1\xF3n de Roca"
+    elemental: Estrato
+    clase: Definitiva
+    cargasRonda: 0
+    costeDefinitivaPuntos: 7
+    comportamiento: "Convierte el rifle en un ca\xF1\xF3n de proyectiles de roca. Cada tiro tiene aviso, atraviesa pared y pierde da\xF1o al hacerlo."
+    parametros:
+    - entidad: "Ca\xF1\xF3n de Roca"
+      clave: disparos_maximos
+      unidad: disparos
+      estado: Prueba
+      valor: 2
+    - entidad: "Ca\xF1\xF3n de Roca"
+      clave: ventana_disparo
+      unidad: s
+      estado: Prueba
+      valor: 8
+    - entidad: "Ca\xF1\xF3n de Roca"
+      clave: paredes_por_disparo_maximas
+      unidad: pared
+      estado: Prueba
+      valor: 1
+    - entidad: "Ca\xF1\xF3n de Roca"
+      clave: "da\xF1o_impacto"
+      unidad: PV
+      estado: Prueba
+      valor: 600
+    - entidad: "Ca\xF1\xF3n de Roca"
+      clave: perdida_penetracion
+      unidad: '%'
+      estado: Prueba
+      valor: 35
+    - entidad: "Ca\xF1\xF3n de Roca"
+      clave: espesor_maximo_penetrable
+      unidad: m
+      estado: Prueba
+      valor: 0.9
+    - entidad: "Ca\xF1\xF3n de Roca"
+      clave: alcance
+      unidad: m
+      estado: Prueba
+      valor: 45
+    - entidad: "Ca\xF1\xF3n de Roca"
+      clave: aviso_por_disparo
+      unidad: s
+      estado: Prueba
+      valor: 0.65
+    pendientes: []

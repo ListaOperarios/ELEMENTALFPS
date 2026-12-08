@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18d4a911249e980459b40fbfd7ca3d4d, type: 3}
+  m_Name: "Fisi\xF3n"
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Habilidad
+  datos:
+    nombre: "Fisi\xF3n"
+    elemental: Ignio
+    clase: Definitiva
+    cargasRonda: 0
+    costeDefinitivaPuntos: 8
+    comportamiento: "Carga con escudo rompible. Si se rompe, Ignio puede recibir da\xF1o. Al detonar pierde vida. En el anillo inmediato ejecuta. Los dem\xE1s anillos aplican da\xF1o y aturdimiento decrecientes. Tras cobertura s\xF3lida queda mareo. Tambi\xE9n da\xF1a a aliados."
+    parametros:
+    - entidad: "Fisi\xF3n"
+      clave: canalizacion
+      unidad: s
+      estado: Prueba
+      valor: 2
+    - entidad: "Fisi\xF3n"
+      clave: coste_vida_maxima
+      unidad: '%'
+      estado: Prueba
+      valor: 50
+    - entidad: "Fisi\xF3n"
+      clave: vida_minima_al_detonar
+      unidad: PV
+      estado: Prueba
+      valor: 1
+    - entidad: "Fisi\xF3n"
+      clave: aturdimiento_exterior_relativo_al_intermedio
+      unidad: '%'
+      estado: Prueba
+      valor: 50
+    - entidad: "Fisi\xF3n"
+      clave: resistencia_escudo
+      unidad: "% de vida m\xE1xima"
+      estado: Prueba
+      valor: 35
+    - entidad: "Fisi\xF3n"
+      clave: radio_central
+      unidad: m
+      estado: Prueba
+      valor: 1.8
+    - entidad: "Fisi\xF3n"
+      clave: radio_intermedio_exterior
+      unidad: m
+      estado: Prueba
+      valor: 4.5
+    - entidad: "Fisi\xF3n"
+      clave: radio_maximo
+      unidad: m
+      estado: Prueba
+      valor: 7
+    - entidad: "Fisi\xF3n"
+      clave: "da\xF1o_intermedio"
+      unidad: PV
+      estado: Prueba
+      valor: 480
+    - entidad: "Fisi\xF3n"
+      clave: "da\xF1o_exterior"
+      unidad: PV
+      estado: Prueba
+      valor: 240
+    - entidad: "Fisi\xF3n"
+      clave: aturdimiento_intermedio
+      unidad: s
+      estado: Prueba
+      valor: 1.6
+    - entidad: "Fisi\xF3n"
+      clave: aturdimiento_exterior
+      unidad: s
+      estado: Prueba
+      valor: 0.8
+    - entidad: "Fisi\xF3n"
+      clave: mareo_tras_cobertura
+      unidad: s
+      estado: Prueba
+      valor: 0.4
+    - entidad: "Fisi\xF3n"
+      clave: "da\xF1o_aliado_relativo"
+      unidad: '%'
+      estado: Prueba
+      valor: 35
+    pendientes: []

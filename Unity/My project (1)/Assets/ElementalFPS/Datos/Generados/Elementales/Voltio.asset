@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ce0ffd50f243a7449b0cdf237ab9fe9, type: 3}
+  m_Name: Voltio
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Elemental
+  datos:
+    nombre: Voltio
+    tipo: Rayo
+    rol: Iniciador
+    arma: Pistola pesada
+    vitalidad: 2
+    vidaMaximaReferenciaPV: 580
+    versatilidad: 8
+    criticoPct: 8
+    habilidades:
+    - "Rel\xE1mpago"
+    - "Bala El\xE9ctrica"
+    - Gran Trueno
+    interacciones: "Bala El\xE9ctrica exige l\xEDnea libre entre saltos y recalcula un cr\xEDtico por nuevo blanco. Rel\xE1mpago exige visi\xF3n directa hacia el destello para cegar fuera del impacto. Gran Trueno afecta dentro del \xE1rea aunque el personaje est\xE9 tras cobertura."
+  armaIncorporada: {fileID: 11400000, guid: ca56ef99da000594da9a9f125004a47c, type: 2}
+  habilidades:
+  - {fileID: 11400000, guid: 1fe46445a6597fd409050062d164d06a, type: 2}
+  - {fileID: 11400000, guid: e014ae19bbe8b3e4b9cc952121da49f9, type: 2}
+  - {fileID: 11400000, guid: 783e1ef1c89181a45960fc53eeab94c4, type: 2}

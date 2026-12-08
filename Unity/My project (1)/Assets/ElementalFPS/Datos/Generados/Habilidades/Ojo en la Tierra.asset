@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18d4a911249e980459b40fbfd7ca3d4d, type: 3}
+  m_Name: Ojo en la Tierra
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Habilidad
+  datos:
+    nombre: Ojo en la Tierra
+    elemental: Estrato
+    clase: Normal
+    cargasRonda: 1
+    costeDefinitivaPuntos: 0
+    comportamiento: "Coloca una c\xE1mara destructible en una superficie visible. Marca la \xFAltima posici\xF3n vista para su combinaci\xF3n con el ca\xF1\xF3n."
+    parametros:
+    - entidad: Ojo en la Tierra
+      clave: alcance_colocacion
+      unidad: m
+      estado: Prueba
+      valor: 18
+    - entidad: Ojo en la Tierra
+      clave: duracion
+      unidad: s
+      estado: Prueba
+      valor: 20
+    - entidad: Ojo en la Tierra
+      clave: resistencia
+      unidad: PV
+      estado: Prueba
+      valor: 100
+    - entidad: Ojo en la Tierra
+      clave: alcance_vision
+      unidad: m
+      estado: Prueba
+      valor: 18
+    - entidad: Ojo en la Tierra
+      clave: angulo_total_vision
+      unidad: grados
+      estado: Prueba
+      valor: 80
+    - entidad: Ojo en la Tierra
+      clave: duracion_marca_ultima_posicion
+      unidad: s
+      estado: Prueba
+      valor: 1.5
+    pendientes: []

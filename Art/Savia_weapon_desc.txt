@@ -1,0 +1,7 @@
+Savia · Par de revólveres ficticios
+
+Crea una hoja de referencia visual para modelado 3D de este accesorio ficticio de ELEMENTALFPS. Usa la hoja de personaje adjunta, Savia_csheet.jpeg, como referencia de paleta, materiales y estilo. Dibuja únicamente el accesorio.
+
+Dos accesorios gemelos en gris ceniza, berenjena muy oscuro y marrón seco. Una raíz marchita se integra en cada empuñadura como corteza. Usa acabados mates y desgaste suave. Mostrar los dos juntos y las vistas ortográficas de uno, con un detalle del motivo de raíz.
+
+Composición: vistas lateral, superior y frontal ortográficas, consistentes entre sí y a la misma escala, más una vista en tres cuartos. Usa fondo gris claro, luz uniforme, bordes legibles y espacio entre vistas. Mantén las formas exteriores estilizadas. Sin logotipos, cotas ni despiece interno.

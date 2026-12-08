@@ -1,0 +1,9 @@
+Voltio · Rayo · Iniciador
+
+Hoja de diseño de personaje original para ELEMENTALFPS, un FPS competitivo estilizado. Mostrar al mismo personaje de cuerpo entero en vistas ortográficas frontal, lateral y trasera, más una vista en tres cuartos. Usar pose neutra en las vistas ortográficas, misma escala, silueta, facciones y ropa en todas ellas. Dejar visibles manos y calzado. Fondo gris claro, luz uniforme, bordes claros, sin texto ni logotipos. Estética apta para adolescentes.
+
+Chico de pelo largo con el cuerpo compuesto en gran parte de electricidad en movimiento. Silueta humana clara, interior azul eléctrico y líneas blancas finas. El corte de la chaqueta y los pantalones se adivina dentro de la electricidad. Ojos y pelo brillan más que el cuerpo.
+
+En recuadros aparte, mostrar accesorios y efectos. Mostrar un detalle de los ojos, el pelo y el borde de la chaqueta. Dibujar Relámpago, Bala Eléctrica y Gran Trueno en muestras separadas, reservando las descargas grandes para las poses de habilidad.
+
+Mostrar el arma por separado como accesorio visual del personaje. Pistola pesada ficticia de silueta sólida y oscura, fácil de reconocer sobre el brillo del personaje.

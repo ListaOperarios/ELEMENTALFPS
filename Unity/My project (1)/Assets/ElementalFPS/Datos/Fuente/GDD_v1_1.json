@@ -1,0 +1,2716 @@
+{
+  "revision": "GDD v1.1",
+  "tipos": [
+    {
+      "atacante": "Agua",
+      "receptor": "Agua",
+      "multiplicador": 1
+    },
+    {
+      "atacante": "Agua",
+      "receptor": "Fuego",
+      "multiplicador": 1.15
+    },
+    {
+      "atacante": "Agua",
+      "receptor": "Naturaleza",
+      "multiplicador": 1
+    },
+    {
+      "atacante": "Agua",
+      "receptor": "Tierra",
+      "multiplicador": 1
+    },
+    {
+      "atacante": "Agua",
+      "receptor": "Rayo",
+      "multiplicador": 0.86
+    },
+    {
+      "atacante": "Fuego",
+      "receptor": "Agua",
+      "multiplicador": 0.86
+    },
+    {
+      "atacante": "Fuego",
+      "receptor": "Fuego",
+      "multiplicador": 1
+    },
+    {
+      "atacante": "Fuego",
+      "receptor": "Naturaleza",
+      "multiplicador": 1.15
+    },
+    {
+      "atacante": "Fuego",
+      "receptor": "Tierra",
+      "multiplicador": 1
+    },
+    {
+      "atacante": "Fuego",
+      "receptor": "Rayo",
+      "multiplicador": 1
+    },
+    {
+      "atacante": "Naturaleza",
+      "receptor": "Agua",
+      "multiplicador": 1
+    },
+    {
+      "atacante": "Naturaleza",
+      "receptor": "Fuego",
+      "multiplicador": 0.86
+    },
+    {
+      "atacante": "Naturaleza",
+      "receptor": "Naturaleza",
+      "multiplicador": 1
+    },
+    {
+      "atacante": "Naturaleza",
+      "receptor": "Tierra",
+      "multiplicador": 1.15
+    },
+    {
+      "atacante": "Naturaleza",
+      "receptor": "Rayo",
+      "multiplicador": 1
+    },
+    {
+      "atacante": "Tierra",
+      "receptor": "Agua",
+      "multiplicador": 1
+    },
+    {
+      "atacante": "Tierra",
+      "receptor": "Fuego",
+      "multiplicador": 1
+    },
+    {
+      "atacante": "Tierra",
+      "receptor": "Naturaleza",
+      "multiplicador": 0.86
+    },
+    {
+      "atacante": "Tierra",
+      "receptor": "Tierra",
+      "multiplicador": 1
+    },
+    {
+      "atacante": "Tierra",
+      "receptor": "Rayo",
+      "multiplicador": 1.15
+    },
+    {
+      "atacante": "Rayo",
+      "receptor": "Agua",
+      "multiplicador": 1.15
+    },
+    {
+      "atacante": "Rayo",
+      "receptor": "Fuego",
+      "multiplicador": 1
+    },
+    {
+      "atacante": "Rayo",
+      "receptor": "Naturaleza",
+      "multiplicador": 1
+    },
+    {
+      "atacante": "Rayo",
+      "receptor": "Tierra",
+      "multiplicador": 0.86
+    },
+    {
+      "atacante": "Rayo",
+      "receptor": "Rayo",
+      "multiplicador": 1
+    }
+  ],
+  "estadisticas": [
+    {
+      "entidad": "Daño Elemental",
+      "clave": "puntos_iniciales",
+      "valor": 0,
+      "unidad": "pp",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Afinidad",
+      "clave": "multiplicador_minimo",
+      "valor": 0,
+      "unidad": "factor",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Defensa",
+      "clave": "reduccion_maxima",
+      "valor": 100,
+      "unidad": "%",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Vitalidad",
+      "clave": "puntos_base_formula",
+      "valor": 450,
+      "unidad": "PV",
+      "estado": "Acordado"
+    },
+    {
+      "entidad": "Vitalidad",
+      "clave": "vida_por_punto",
+      "valor": 65,
+      "unidad": "PV",
+      "estado": "Acordado"
+    },
+    {
+      "entidad": "Vitalidad",
+      "clave": "minimo_base_de_prueba",
+      "valor": 2,
+      "unidad": "puntos",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Vitalidad",
+      "clave": "maximo_base_de_prueba",
+      "valor": 10,
+      "unidad": "puntos",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Vitalidad",
+      "clave": "vida_minima_de_prueba",
+      "valor": 580,
+      "unidad": "PV",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Vitalidad",
+      "clave": "vida_maxima_de_prueba",
+      "valor": 1100,
+      "unidad": "PV",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Versatilidad",
+      "clave": "referencia",
+      "valor": 5,
+      "unidad": "puntos",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Versatilidad",
+      "clave": "velocidad_por_punto",
+      "valor": 2,
+      "unidad": "%",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Versatilidad",
+      "clave": "tiempo_recarga_por_punto",
+      "valor": -3,
+      "unidad": "%",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Crítico",
+      "clave": "probabilidad_base_minima",
+      "valor": 4,
+      "unidad": "%",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Crítico",
+      "clave": "probabilidad_base_maxima",
+      "valor": 10,
+      "unidad": "%",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Crítico",
+      "clave": "rango_automaticas_minimo",
+      "valor": 4,
+      "unidad": "%",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Crítico",
+      "clave": "rango_automaticas_maximo",
+      "valor": 6,
+      "unidad": "%",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Crítico",
+      "clave": "rango_armas_lentas_minimo",
+      "valor": 7,
+      "unidad": "%",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Crítico",
+      "clave": "rango_armas_lentas_maximo",
+      "valor": 10,
+      "unidad": "%",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Crítico",
+      "clave": "daño_adicional",
+      "valor": 20,
+      "unidad": "%",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Crítico",
+      "clave": "tope_compras_normales",
+      "valor": 15,
+      "unidad": "%",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Defensa",
+      "clave": "valor_inicial",
+      "valor": 0,
+      "unidad": "%",
+      "estado": "Acordado"
+    },
+    {
+      "entidad": "Armas de bala",
+      "clave": "caida_lineal_hasta_multiplo_alcance_optimo",
+      "valor": 2,
+      "unidad": "factor",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Armas de bala",
+      "clave": "daño_minimo_por_distancia",
+      "valor": 65,
+      "unidad": "%",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Movimiento",
+      "clave": "tope_bonificacion_total",
+      "valor": 35,
+      "unidad": "%",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Recarga",
+      "clave": "reduccion_total_maxima",
+      "valor": 50,
+      "unidad": "%",
+      "estado": "Prueba"
+    }
+  ],
+  "economia": [
+    {
+      "entidad": "Compra",
+      "clave": "huecos_compartidos",
+      "valor": 2,
+      "unidad": "huecos",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Compra",
+      "clave": "placas_maximas",
+      "valor": 1,
+      "unidad": "placa",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Economía",
+      "clave": "saldo_inicial",
+      "valor": 650,
+      "unidad": "créditos",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Economía",
+      "clave": "ingreso_por_cierre",
+      "valor": 300,
+      "unidad": "créditos",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Economía",
+      "clave": "ingreso_por_victoria_adicional",
+      "valor": 50,
+      "unidad": "créditos",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Economía",
+      "clave": "ingreso_por_eliminacion",
+      "valor": 0,
+      "unidad": "créditos",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Economía",
+      "clave": "ingreso_por_objetivo",
+      "valor": 0,
+      "unidad": "créditos",
+      "estado": "Prueba"
+    }
+  ],
+  "partida": [
+    {
+      "entidad": "Formato 2v2",
+      "clave": "jugadores_por_equipo",
+      "valor": 2,
+      "unidad": "jugadores",
+      "estado": "Acordado"
+    },
+    {
+      "entidad": "Formato 4v4",
+      "clave": "jugadores_por_equipo",
+      "valor": 4,
+      "unidad": "jugadores",
+      "estado": "Acordado"
+    },
+    {
+      "entidad": "Personalizada",
+      "clave": "jugadores_totales_maximos",
+      "valor": 4,
+      "unidad": "jugadores",
+      "estado": "Acordado"
+    },
+    {
+      "entidad": "Selección",
+      "clave": "elementales_del_mismo_tipo_maximos",
+      "valor": 1,
+      "unidad": "por equipo",
+      "estado": "Acordado"
+    },
+    {
+      "entidad": "Ronda",
+      "clave": "vidas_iniciales",
+      "valor": 1,
+      "unidad": "por personaje",
+      "estado": "Acordado"
+    },
+    {
+      "entidad": "Ronda",
+      "clave": "regresos_maximos",
+      "valor": 1,
+      "unidad": "por personaje",
+      "estado": "Acordado"
+    },
+    {
+      "entidad": "Mapas",
+      "clave": "cantidad_beta",
+      "valor": 2,
+      "unidad": "mapas",
+      "estado": "Acordado"
+    },
+    {
+      "entidad": "Partida",
+      "clave": "duracion_media_objetivo",
+      "valor": 20,
+      "unidad": "min",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Partida",
+      "clave": "rondas_para_ganar",
+      "valor": 8,
+      "unidad": "rondas",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Partida",
+      "clave": "cambio_de_lado_despues_de",
+      "valor": 7,
+      "unidad": "rondas",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Partida",
+      "clave": "rondas_maximas",
+      "valor": 15,
+      "unidad": "rondas",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Compra",
+      "clave": "duracion",
+      "valor": 20,
+      "unidad": "s",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Combate",
+      "clave": "duracion_antes_del_plantado",
+      "valor": 90,
+      "unidad": "s",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Artefacto",
+      "clave": "plantado",
+      "valor": 4,
+      "unidad": "s",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Artefacto",
+      "clave": "tiempo_hasta_detonacion",
+      "valor": 35,
+      "unidad": "s",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Artefacto",
+      "clave": "desactivacion",
+      "valor": 6,
+      "unidad": "s",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Cierre",
+      "clave": "duracion",
+      "valor": 5,
+      "unidad": "s",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Definitiva",
+      "clave": "puntos_inicio_partida",
+      "valor": 0,
+      "unidad": "puntos",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Definitiva",
+      "clave": "puntos_por_eliminacion",
+      "valor": 1,
+      "unidad": "punto",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Definitiva",
+      "clave": "puntos_por_cierre_de_ronda",
+      "valor": 1,
+      "unidad": "punto",
+      "estado": "Prueba"
+    },
+    {
+      "entidad": "Definitiva",
+      "clave": "usos_maximos_por_ronda",
+      "valor": 1,
+      "unidad": "uso",
+      "estado": "Prueba"
+    }
+  ],
+  "armas": [
+    {
+      "nombre": "Escopeta de combate",
+      "elemental": "Prisma",
+      "danioBasePV": 36,
+      "cadenciaDisparosS": 2,
+      "apuntadoS": 0.26,
+      "recargaS": 2.4,
+      "cargadorDisparos": 8,
+      "reservaDisparos": 32,
+      "alcanceOptimoM": 12,
+      "tieneMultiplicadorCabeza": true,
+      "multiplicadorCabeza": 1.35,
+      "parametros": [
+        {
+          "entidad": "Escopeta de combate",
+          "clave": "perdigones",
+          "valor": 8,
+          "unidad": "por disparo",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Escopeta de combate",
+          "clave": "daño_corporal_total_optimo",
+          "valor": 288,
+          "unidad": "PV",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": [
+        {
+          "clave": "dispersion",
+          "estado": "PENDIENTE"
+        },
+        {
+          "clave": "retroceso",
+          "estado": "PENDIENTE"
+        }
+      ]
+    },
+    {
+      "nombre": "Subfusil",
+      "elemental": "Alca",
+      "danioBasePV": 94,
+      "cadenciaDisparosS": 12,
+      "apuntadoS": 0.2,
+      "recargaS": 1.8,
+      "cargadorDisparos": 28,
+      "reservaDisparos": 112,
+      "alcanceOptimoM": 14,
+      "tieneMultiplicadorCabeza": true,
+      "multiplicadorCabeza": 1.6,
+      "parametros": [],
+      "pendientes": [
+        {
+          "clave": "dispersion",
+          "estado": "PENDIENTE"
+        },
+        {
+          "clave": "retroceso",
+          "estado": "PENDIENTE"
+        }
+      ]
+    },
+    {
+      "nombre": "Ametralladora pesada",
+      "elemental": "Ignio",
+      "danioBasePV": 112,
+      "cadenciaDisparosS": 9,
+      "apuntadoS": 0.38,
+      "recargaS": 3.8,
+      "cargadorDisparos": 65,
+      "reservaDisparos": 130,
+      "alcanceOptimoM": 26,
+      "tieneMultiplicadorCabeza": true,
+      "multiplicadorCabeza": 1.55,
+      "parametros": [],
+      "pendientes": [
+        {
+          "clave": "dispersion",
+          "estado": "PENDIENTE"
+        },
+        {
+          "clave": "retroceso",
+          "estado": "PENDIENTE"
+        }
+      ]
+    },
+    {
+      "nombre": "Lanzagranadas",
+      "elemental": "Averno",
+      "danioBasePV": 295,
+      "cadenciaDisparosS": 1.15,
+      "apuntadoS": 0.34,
+      "recargaS": 2.8,
+      "cargadorDisparos": 5,
+      "reservaDisparos": 20,
+      "alcanceOptimoM": 24,
+      "tieneMultiplicadorCabeza": false,
+      "multiplicadorCabeza": 0,
+      "parametros": [
+        {
+          "entidad": "Lanzagranadas",
+          "clave": "radio_explosion",
+          "valor": 2.2,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Lanzagranadas",
+          "clave": "daño_borde_explosion",
+          "valor": 50,
+          "unidad": "% del máximo",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Lanzagranadas",
+          "clave": "radio_fuego",
+          "valor": 1.8,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Lanzagranadas",
+          "clave": "duracion_fuego",
+          "valor": 3,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Lanzagranadas",
+          "clave": "intervalo_pulso",
+          "valor": 0.5,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Lanzagranadas",
+          "clave": "daño_por_pulso",
+          "valor": 20,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Lanzagranadas",
+          "clave": "alcance_maximo_proyectil",
+          "valor": 32,
+          "unidad": "m",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": [
+        {
+          "clave": "velocidad_proyectil",
+          "estado": "PENDIENTE"
+        },
+        {
+          "clave": "activacion_explosion",
+          "estado": "PENDIENTE"
+        }
+      ]
+    },
+    {
+      "nombre": "Pistola básica",
+      "elemental": "Brote",
+      "danioBasePV": 122,
+      "cadenciaDisparosS": 5.5,
+      "apuntadoS": 0.16,
+      "recargaS": 1.45,
+      "cargadorDisparos": 14,
+      "reservaDisparos": 56,
+      "alcanceOptimoM": 17,
+      "tieneMultiplicadorCabeza": true,
+      "multiplicadorCabeza": 1.7,
+      "parametros": [],
+      "pendientes": [
+        {
+          "clave": "dispersion",
+          "estado": "PENDIENTE"
+        },
+        {
+          "clave": "retroceso",
+          "estado": "PENDIENTE"
+        }
+      ]
+    },
+    {
+      "nombre": "Doble revólver",
+      "elemental": "Savia",
+      "danioBasePV": 145,
+      "cadenciaDisparosS": 2.8,
+      "apuntadoS": 0.2,
+      "recargaS": 2.3,
+      "cargadorDisparos": 12,
+      "reservaDisparos": 48,
+      "alcanceOptimoM": 18,
+      "tieneMultiplicadorCabeza": true,
+      "multiplicadorCabeza": 1.6,
+      "parametros": [
+        {
+          "entidad": "Doble revólver",
+          "clave": "balas_por_pulsacion",
+          "valor": 2,
+          "unidad": "balas",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Doble revólver",
+          "clave": "daño_corporal_total_optimo",
+          "valor": 290,
+          "unidad": "PV",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": [
+        {
+          "clave": "dispersion",
+          "estado": "PENDIENTE"
+        },
+        {
+          "clave": "retroceso",
+          "estado": "PENDIENTE"
+        },
+        {
+          "clave": "unidad_cargador_reserva",
+          "estado": "PENDIENTE"
+        }
+      ]
+    },
+    {
+      "nombre": "Minigun",
+      "elemental": "Monolito",
+      "danioBasePV": 70,
+      "cadenciaDisparosS": 14,
+      "apuntadoS": 0.45,
+      "recargaS": 4.2,
+      "cargadorDisparos": 90,
+      "reservaDisparos": 180,
+      "alcanceOptimoM": 23,
+      "tieneMultiplicadorCabeza": true,
+      "multiplicadorCabeza": 1.4,
+      "parametros": [
+        {
+          "entidad": "Minigun",
+          "clave": "preparacion_del_giro",
+          "valor": 0.35,
+          "unidad": "s",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": [
+        {
+          "clave": "dispersion",
+          "estado": "PENDIENTE"
+        },
+        {
+          "clave": "retroceso",
+          "estado": "PENDIENTE"
+        }
+      ]
+    },
+    {
+      "nombre": "Rifle de tirador",
+      "elemental": "Estrato",
+      "danioBasePV": 325,
+      "cadenciaDisparosS": 1.35,
+      "apuntadoS": 0.42,
+      "recargaS": 2.6,
+      "cargadorDisparos": 6,
+      "reservaDisparos": 24,
+      "alcanceOptimoM": 42,
+      "tieneMultiplicadorCabeza": true,
+      "multiplicadorCabeza": 1.75,
+      "parametros": [],
+      "pendientes": [
+        {
+          "clave": "dispersion",
+          "estado": "PENDIENTE"
+        },
+        {
+          "clave": "retroceso",
+          "estado": "PENDIENTE"
+        }
+      ]
+    },
+    {
+      "nombre": "Pistola pesada",
+      "elemental": "Voltio",
+      "danioBasePV": 225,
+      "cadenciaDisparosS": 3.2,
+      "apuntadoS": 0.23,
+      "recargaS": 1.9,
+      "cargadorDisparos": 8,
+      "reservaDisparos": 32,
+      "alcanceOptimoM": 22,
+      "tieneMultiplicadorCabeza": true,
+      "multiplicadorCabeza": 1.75,
+      "parametros": [],
+      "pendientes": [
+        {
+          "clave": "dispersion",
+          "estado": "PENDIENTE"
+        },
+        {
+          "clave": "retroceso",
+          "estado": "PENDIENTE"
+        }
+      ]
+    },
+    {
+      "nombre": "Rifle semiautomático",
+      "elemental": "Rebob",
+      "danioBasePV": 187,
+      "cadenciaDisparosS": 5,
+      "apuntadoS": 0.27,
+      "recargaS": 2.1,
+      "cargadorDisparos": 14,
+      "reservaDisparos": 56,
+      "alcanceOptimoM": 30,
+      "tieneMultiplicadorCabeza": true,
+      "multiplicadorCabeza": 1.65,
+      "parametros": [],
+      "pendientes": [
+        {
+          "clave": "dispersion",
+          "estado": "PENDIENTE"
+        },
+        {
+          "clave": "retroceso",
+          "estado": "PENDIENTE"
+        }
+      ]
+    }
+  ],
+  "habilidades": [
+    {
+      "nombre": "Neblina",
+      "elemental": "Prisma",
+      "clase": "Normal",
+      "cargasRonda": 1,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Esfera de niebla que bloquea la visión de ambos equipos.",
+      "parametros": [
+        {
+          "entidad": "Neblina",
+          "clave": "duracion",
+          "valor": 6,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Neblina",
+          "clave": "radio",
+          "valor": 3.5,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Neblina",
+          "clave": "alcance_colocacion",
+          "valor": 16,
+          "unidad": "m",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Ola",
+      "elemental": "Prisma",
+      "clase": "Normal",
+      "cargasRonda": 1,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Ola en cono que ralentiza y enturbia la visión. Puede dispararse o dejarse colocada para activación remota. La versión colocada es destructible en beta.",
+      "parametros": [
+        {
+          "entidad": "Ola",
+          "clave": "duracion_estados",
+          "valor": 2,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Ola",
+          "clave": "alcance",
+          "valor": 10,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Ola",
+          "clave": "angulo_total_cono",
+          "valor": 65,
+          "unidad": "grados",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Ola",
+          "clave": "ralentizacion",
+          "valor": 25,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Ola",
+          "clave": "resistencia_trampa",
+          "valor": 140,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Ola",
+          "clave": "tiempo_colocacion",
+          "valor": 0.5,
+          "unidad": "s",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Cárcel Acuática",
+      "elemental": "Prisma",
+      "clase": "Definitiva",
+      "cargasRonda": 0,
+      "costeDefinitivaPuntos": 8,
+      "comportamiento": "Atrapa y acaba ejecutando a los cautivos. Con el máximo de cautivos tarda el doble. Los cautivos pueden disparar y sus compañeros pueden romper la cárcel desde fuera.",
+      "parametros": [
+        {
+          "entidad": "Cárcel Acuática",
+          "clave": "cautivos_maximos",
+          "valor": 2,
+          "unidad": "personajes",
+          "estado": "Acordado"
+        },
+        {
+          "entidad": "Cárcel Acuática",
+          "clave": "ejecucion_un_cautivo",
+          "valor": 3,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cárcel Acuática",
+          "clave": "ejecucion_dos_cautivos",
+          "valor": 6,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cárcel Acuática",
+          "clave": "alcance",
+          "valor": 14,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cárcel Acuática",
+          "clave": "radio_captura",
+          "valor": 2.1,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cárcel Acuática",
+          "clave": "resistencia",
+          "valor": 420,
+          "unidad": "PV",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Paso Acuático",
+      "elemental": "Alca",
+      "clase": "Normal",
+      "cargasRonda": 2,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Carrera acelerada sobre agua que amortigua las pisadas. Solo se oye de cerca o con poco ruido ambiente.",
+      "parametros": [
+        {
+          "entidad": "Paso Acuático",
+          "clave": "duracion",
+          "valor": 2,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Paso Acuático",
+          "clave": "velocidad_adicional",
+          "valor": 18,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Paso Acuático",
+          "clave": "radio_audible_maximo",
+          "valor": 4,
+          "unidad": "m",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": [
+        {
+          "clave": "intervalo_entre_usos",
+          "estado": "PENDIENTE"
+        }
+      ]
+    },
+    {
+      "nombre": "Embestida Acuática",
+      "elemental": "Alca",
+      "clase": "Normal",
+      "cargasRonda": 1,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Protección rompible alrededor del cuerpo. Puede disparar con dispersión de movimiento. El primer impacto inflige daño, empuja y aturde. Romper la protección deja el movimiento restante.",
+      "parametros": [
+        {
+          "entidad": "Embestida Acuática",
+          "clave": "duracion_maxima",
+          "valor": 1.25,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Embestida Acuática",
+          "clave": "absorcion_vida_maxima",
+          "valor": 30,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Embestida Acuática",
+          "clave": "aturdimiento_choque",
+          "valor": 0.4,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Embestida Acuática",
+          "clave": "velocidad_adicional",
+          "valor": 25,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Embestida Acuática",
+          "clave": "daño_choque",
+          "valor": 105,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Embestida Acuática",
+          "clave": "empuje",
+          "valor": 1.4,
+          "unidad": "m",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Cuerpo Gaseoso",
+      "elemental": "Alca",
+      "clase": "Definitiva",
+      "cargasRonda": 0,
+      "costeDefinitivaPuntos": 8,
+      "comportamiento": "Si muere durante la ventana activa, elige un lugar recorrido en la ronda y reaparece allí. El vapor anticipa la aparición en la versión de prueba.",
+      "parametros": [
+        {
+          "entidad": "Cuerpo Gaseoso",
+          "clave": "ventana_muerte",
+          "valor": 6,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cuerpo Gaseoso",
+          "clave": "puntos_reaparicion_maximos",
+          "valor": 3,
+          "unidad": "puntos",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cuerpo Gaseoso",
+          "clave": "aviso_vapor",
+          "valor": 1,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cuerpo Gaseoso",
+          "clave": "vida_maxima_al_volver",
+          "valor": 50,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cuerpo Gaseoso",
+          "clave": "tiempo_eleccion_tras_caer",
+          "valor": 4,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cuerpo Gaseoso",
+          "clave": "separacion_puntos_minima",
+          "valor": 6,
+          "unidad": "m",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Llamarada",
+      "elemental": "Ignio",
+      "clase": "Normal",
+      "cargasRonda": 1,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Ataque lineal cargado, lento, potente y de largo alcance, con función similar a un disparo de francotirador.",
+      "parametros": [
+        {
+          "entidad": "Llamarada",
+          "clave": "preparacion",
+          "valor": 0.7,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Llamarada",
+          "clave": "daño",
+          "valor": 440,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Llamarada",
+          "clave": "alcance",
+          "valor": 45,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Llamarada",
+          "clave": "anchura_total",
+          "valor": 0.6,
+          "unidad": "m",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Sobrecalentamiento",
+      "elemental": "Ignio",
+      "clase": "Normal",
+      "cargasRonda": 1,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Aumenta la cadencia y permite disparar más balas. Al terminar hay una pausa de enfriamiento.",
+      "parametros": [
+        {
+          "entidad": "Sobrecalentamiento",
+          "clave": "duracion",
+          "valor": 5,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Sobrecalentamiento",
+          "clave": "cadencia_adicional",
+          "valor": 20,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Sobrecalentamiento",
+          "clave": "cartuchos_temporales",
+          "valor": 18,
+          "unidad": "cartuchos",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Sobrecalentamiento",
+          "clave": "enfriamiento_sin_disparo",
+          "valor": 0.8,
+          "unidad": "s",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Fisión",
+      "elemental": "Ignio",
+      "clase": "Definitiva",
+      "cargasRonda": 0,
+      "costeDefinitivaPuntos": 8,
+      "comportamiento": "Carga con escudo rompible. Si se rompe, Ignio puede recibir daño. Al detonar pierde vida. En el anillo inmediato ejecuta. Los demás anillos aplican daño y aturdimiento decrecientes. Tras cobertura sólida queda mareo. También daña a aliados.",
+      "parametros": [
+        {
+          "entidad": "Fisión",
+          "clave": "canalizacion",
+          "valor": 2,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fisión",
+          "clave": "coste_vida_maxima",
+          "valor": 50,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fisión",
+          "clave": "vida_minima_al_detonar",
+          "valor": 1,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fisión",
+          "clave": "aturdimiento_exterior_relativo_al_intermedio",
+          "valor": 50,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fisión",
+          "clave": "resistencia_escudo",
+          "valor": 35,
+          "unidad": "% de vida máxima",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fisión",
+          "clave": "radio_central",
+          "valor": 1.8,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fisión",
+          "clave": "radio_intermedio_exterior",
+          "valor": 4.5,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fisión",
+          "clave": "radio_maximo",
+          "valor": 7,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fisión",
+          "clave": "daño_intermedio",
+          "valor": 480,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fisión",
+          "clave": "daño_exterior",
+          "valor": 240,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fisión",
+          "clave": "aturdimiento_intermedio",
+          "valor": 1.6,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fisión",
+          "clave": "aturdimiento_exterior",
+          "valor": 0.8,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fisión",
+          "clave": "mareo_tras_cobertura",
+          "valor": 0.4,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fisión",
+          "clave": "daño_aliado_relativo",
+          "valor": 35,
+          "unidad": "%",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Cóctel del Diablo",
+      "elemental": "Averno",
+      "clase": "Normal",
+      "cargasRonda": 1,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Lanza una botella que explota y deja suelo en llamas.",
+      "parametros": [
+        {
+          "entidad": "Cóctel del Diablo",
+          "clave": "duracion_fuego",
+          "valor": 5,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cóctel del Diablo",
+          "clave": "alcance",
+          "valor": 18,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cóctel del Diablo",
+          "clave": "radio",
+          "valor": 3,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cóctel del Diablo",
+          "clave": "daño_impacto",
+          "valor": 80,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cóctel del Diablo",
+          "clave": "daño_por_pulso",
+          "valor": 30,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fuego de Averno",
+          "clave": "intervalo_pulso",
+          "valor": 0.5,
+          "unidad": "s",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Fénix",
+      "elemental": "Averno",
+      "clase": "Normal",
+      "cargasRonda": 1,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Controla el ave y ve desde ella. Deja un rastro de fuego mientras el cuerpo de Averno queda expuesto.",
+      "parametros": [
+        {
+          "entidad": "Fénix",
+          "clave": "duracion_control_maxima",
+          "valor": 4,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fénix",
+          "clave": "radio_rastro",
+          "valor": 1.1,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fénix",
+          "clave": "duracion_rastro",
+          "valor": 2.5,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fénix",
+          "clave": "daño_por_pulso",
+          "valor": 25,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fénix",
+          "clave": "resistencia",
+          "valor": 120,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fénix",
+          "clave": "velocidad",
+          "valor": 8,
+          "unidad": "m/s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fuego de Averno",
+          "clave": "intervalo_pulso",
+          "valor": 0.5,
+          "unidad": "s",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Gran Sol",
+      "elemental": "Averno",
+      "clase": "Definitiva",
+      "cargasRonda": 0,
+      "costeDefinitivaPuntos": 7,
+      "comportamiento": "Marca zonas en minimapa. Cada descarga hace daño de impacto y deja fuego. Los impactos sucesivos pueden volver a dañar. Las zonas de fuego superpuestas refrescan su duración sin sumar daño por segundo.",
+      "parametros": [
+        {
+          "entidad": "Gran Sol",
+          "clave": "descargas_maximas",
+          "valor": 3,
+          "unidad": "descargas",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gran Sol",
+          "clave": "aviso_impacto",
+          "valor": 1.2,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gran Sol",
+          "clave": "seleccion_maxima",
+          "valor": 6,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gran Sol",
+          "clave": "separacion_minima_descargas",
+          "valor": 0.75,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gran Sol",
+          "clave": "radio_impacto_y_fuego",
+          "valor": 3,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gran Sol",
+          "clave": "daño_impacto",
+          "valor": 220,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gran Sol",
+          "clave": "duracion_fuego",
+          "valor": 4,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gran Sol",
+          "clave": "daño_por_pulso",
+          "valor": 35,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Fuego de Averno",
+          "clave": "intervalo_pulso",
+          "valor": 0.5,
+          "unidad": "s",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Raíces Curativas",
+      "elemental": "Brote",
+      "clase": "Normal",
+      "cargasRonda": 2,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Cura un porcentaje de la vida máxima del receptor.",
+      "parametros": [
+        {
+          "entidad": "Raíces Curativas",
+          "clave": "curacion_vida_maxima",
+          "valor": 25,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Raíces Curativas",
+          "clave": "duracion_curacion",
+          "valor": 2,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Raíces Curativas",
+          "clave": "alcance",
+          "valor": 12,
+          "unidad": "m",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": [
+        {
+          "clave": "intervalo_entre_usos",
+          "estado": "PENDIENTE"
+        }
+      ]
+    },
+    {
+      "nombre": "Árbol de Sol",
+      "elemental": "Brote",
+      "clase": "Normal",
+      "cargasRonda": 1,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Envuelve al aliado, lo escuda y regenera vida. El árbol puede romperse.",
+      "parametros": [
+        {
+          "entidad": "Árbol de Sol",
+          "clave": "escudo_vida_maxima",
+          "valor": 25,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Árbol de Sol",
+          "clave": "regeneracion_vida_maxima_maxima",
+          "valor": 20,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Árbol de Sol",
+          "clave": "alcance",
+          "valor": 12,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Árbol de Sol",
+          "clave": "duracion",
+          "valor": 5,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Árbol de Sol",
+          "clave": "resistencia",
+          "valor": 260,
+          "unidad": "PV",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Florecer",
+      "elemental": "Brote",
+      "clase": "Definitiva",
+      "cargasRonda": 0,
+      "costeDefinitivaPuntos": 8,
+      "comportamiento": "Canaliza junto al lugar de caída y revive al aliado con un porcentaje de su vida máxima. La floración avisa mientras ocurre.",
+      "parametros": [
+        {
+          "entidad": "Florecer",
+          "clave": "canalizacion",
+          "valor": 2,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Florecer",
+          "clave": "vida_maxima_al_volver",
+          "valor": 50,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Florecer",
+          "clave": "alcance",
+          "valor": 2.5,
+          "unidad": "m",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Raíces Mortífagas",
+      "elemental": "Savia",
+      "clase": "Normal",
+      "cargasRonda": 2,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Trampas que se activan al pisarlas, se adhieren y dañan con el tiempo hasta romperse.",
+      "parametros": [
+        {
+          "entidad": "Raíces Mortífagas",
+          "clave": "alcance_colocacion",
+          "valor": 8,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Raíces Mortífagas",
+          "clave": "radio_activacion",
+          "valor": 1.1,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Raíces Mortífagas",
+          "clave": "duracion_daño",
+          "valor": 3,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Raíces Mortífagas",
+          "clave": "daño_por_pulso",
+          "valor": 32,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Raíces Mortífagas",
+          "clave": "intervalo_pulso",
+          "valor": 0.5,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Raíces Mortífagas",
+          "clave": "resistencia",
+          "valor": 120,
+          "unidad": "PV",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": [
+        {
+          "clave": "intervalo_entre_usos",
+          "estado": "PENDIENTE"
+        }
+      ]
+    },
+    {
+      "nombre": "Árbol Bajo Eclipse",
+      "elemental": "Savia",
+      "clase": "Normal",
+      "cargasRonda": 1,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Atrapa y eleva al rival, haciéndolo visible. Si completa el ascenso, elimina sus mejoras temporales y lo deja caer con mareo. El árbol se puede destruir.",
+      "parametros": [
+        {
+          "entidad": "Árbol Bajo Eclipse",
+          "clave": "alcance_colocacion",
+          "valor": 10,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Árbol Bajo Eclipse",
+          "clave": "radio_activacion",
+          "valor": 1.2,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Árbol Bajo Eclipse",
+          "clave": "duracion_elevacion",
+          "valor": 2.4,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Árbol Bajo Eclipse",
+          "clave": "altura_maxima",
+          "valor": 2,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Árbol Bajo Eclipse",
+          "clave": "mareo_caida",
+          "valor": 0.5,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Árbol Bajo Eclipse",
+          "clave": "resistencia",
+          "valor": 240,
+          "unidad": "PV",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Marchitar",
+      "elemental": "Savia",
+      "clase": "Definitiva",
+      "cargasRonda": 0,
+      "costeDefinitivaPuntos": 8,
+      "comportamiento": "La visión continua habilita una marca visible para Savia. Puede moverse y disparar mientras observa. Al activar, avisa al rival y canaliza con el arma bajada. Perder visión en cualquier fase reinicia el progreso. Si completa la canalización, ejecuta.",
+      "parametros": [
+        {
+          "entidad": "Marchitar",
+          "clave": "observacion_continua",
+          "valor": 3,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Marchitar",
+          "clave": "canalizacion",
+          "valor": 1,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Marchitar",
+          "clave": "alcance",
+          "valor": 25,
+          "unidad": "m",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Stonehenge",
+      "elemental": "Monolito",
+      "clase": "Normal",
+      "cargasRonda": 1,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Crea piedras que forman un muro y pueden romperse por separado.",
+      "parametros": [
+        {
+          "entidad": "Stonehenge",
+          "clave": "bloques",
+          "valor": 3,
+          "unidad": "bloques",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Stonehenge",
+          "clave": "alcance_colocacion",
+          "valor": 10,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Stonehenge",
+          "clave": "ancho_por_bloque",
+          "valor": 1.5,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Stonehenge",
+          "clave": "altura_por_bloque",
+          "valor": 2.25,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Stonehenge",
+          "clave": "profundidad_por_bloque",
+          "valor": 0.7,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Stonehenge",
+          "clave": "duracion",
+          "valor": 12,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Stonehenge",
+          "clave": "resistencia_por_bloque",
+          "valor": 320,
+          "unidad": "PV",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Tótem",
+      "elemental": "Monolito",
+      "clase": "Normal",
+      "cargasRonda": 1,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Aumenta temporalmente la vida máxima y aporta escudo en su área. La curación puede llenar la vida adicional. Al salir, la vida actual se recorta al máximo correspondiente.",
+      "parametros": [
+        {
+          "entidad": "Tótem",
+          "clave": "aumento_vida_maxima_previa",
+          "valor": 15,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Tótem",
+          "clave": "escudo_vida_maxima_previa",
+          "valor": 15,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Tótem",
+          "clave": "radio",
+          "valor": 4.5,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Tótem",
+          "clave": "alcance_colocacion",
+          "valor": 6,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Tótem",
+          "clave": "duracion",
+          "valor": 9,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Tótem",
+          "clave": "resistencia",
+          "valor": 300,
+          "unidad": "PV",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Gólem",
+      "elemental": "Monolito",
+      "clase": "Definitiva",
+      "cargasRonda": 0,
+      "costeDefinitivaPuntos": 8,
+      "comportamiento": "Transformación con reserva de vida propia y lanzamiento de rocas. Si la destruyen, Monolito vuelve con parte de su vida. Al caducar, recupera el porcentaje previo hasta el límite de prueba.",
+      "parametros": [
+        {
+          "entidad": "Gólem",
+          "clave": "duracion_maxima",
+          "valor": 10,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gólem",
+          "clave": "reserva_sobre_vida_maxima",
+          "valor": 150,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gólem",
+          "clave": "vida_maxima_al_ser_destruido",
+          "valor": 50,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gólem",
+          "clave": "vida_maxima_al_caducar_tope",
+          "valor": 50,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gólem",
+          "clave": "daño_roca_directo",
+          "valor": 230,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gólem",
+          "clave": "radio_salpicadura",
+          "valor": 1.8,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gólem",
+          "clave": "daño_salpicadura",
+          "valor": 95,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gólem",
+          "clave": "cadencia",
+          "valor": 0.8,
+          "unidad": "rocas/s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gólem",
+          "clave": "alcance",
+          "valor": 22,
+          "unidad": "m",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Piedra en el Camino",
+      "elemental": "Estrato",
+      "clase": "Normal",
+      "cargasRonda": 1,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Preselecciona al rival visible más cercano al centro de la mira, dentro del cono y alcance. Una flecha visible para Estrato indica el blanco. Al confirmar se valida y se detiene su movimiento. Puede seguir apuntando y disparando. Si queda sin blanco válido antes de confirmar, conserva la carga.",
+      "parametros": [
+        {
+          "entidad": "Piedra en el Camino",
+          "clave": "inmovilizacion",
+          "valor": 0.8,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Piedra en el Camino",
+          "clave": "alcance",
+          "valor": 22,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Piedra en el Camino",
+          "clave": "semiangulo_seleccion",
+          "valor": 9,
+          "unidad": "grados",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Ojo en la Tierra",
+      "elemental": "Estrato",
+      "clase": "Normal",
+      "cargasRonda": 1,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Coloca una cámara destructible en una superficie visible. Marca la última posición vista para su combinación con el cañón.",
+      "parametros": [
+        {
+          "entidad": "Ojo en la Tierra",
+          "clave": "alcance_colocacion",
+          "valor": 18,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Ojo en la Tierra",
+          "clave": "duracion",
+          "valor": 20,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Ojo en la Tierra",
+          "clave": "resistencia",
+          "valor": 100,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Ojo en la Tierra",
+          "clave": "alcance_vision",
+          "valor": 18,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Ojo en la Tierra",
+          "clave": "angulo_total_vision",
+          "valor": 80,
+          "unidad": "grados",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Ojo en la Tierra",
+          "clave": "duracion_marca_ultima_posicion",
+          "valor": 1.5,
+          "unidad": "s",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Cañón de Roca",
+      "elemental": "Estrato",
+      "clase": "Definitiva",
+      "cargasRonda": 0,
+      "costeDefinitivaPuntos": 7,
+      "comportamiento": "Convierte el rifle en un cañón de proyectiles de roca. Cada tiro tiene aviso, atraviesa pared y pierde daño al hacerlo.",
+      "parametros": [
+        {
+          "entidad": "Cañón de Roca",
+          "clave": "disparos_maximos",
+          "valor": 2,
+          "unidad": "disparos",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cañón de Roca",
+          "clave": "ventana_disparo",
+          "valor": 8,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cañón de Roca",
+          "clave": "paredes_por_disparo_maximas",
+          "valor": 1,
+          "unidad": "pared",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cañón de Roca",
+          "clave": "daño_impacto",
+          "valor": 600,
+          "unidad": "PV",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cañón de Roca",
+          "clave": "perdida_penetracion",
+          "valor": 35,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cañón de Roca",
+          "clave": "espesor_maximo_penetrable",
+          "valor": 0.9,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cañón de Roca",
+          "clave": "alcance",
+          "valor": 45,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Cañón de Roca",
+          "clave": "aviso_por_disparo",
+          "valor": 0.65,
+          "unidad": "s",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Relámpago",
+      "elemental": "Voltio",
+      "clase": "Normal",
+      "cargasRonda": 1,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Marca impactos con aviso muy breve. El destello ciega fuera del impacto si se mira hacia él con visión directa. Dentro ciega y aturde aunque se mire en otra dirección.",
+      "parametros": [
+        {
+          "entidad": "Relámpago",
+          "clave": "impactos",
+          "valor": 2,
+          "unidad": "impactos",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Relámpago",
+          "clave": "aviso",
+          "valor": 0.35,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Relámpago",
+          "clave": "aturdimiento_directo",
+          "valor": 1.5,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Relámpago",
+          "clave": "alcance_marcado",
+          "valor": 22,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Relámpago",
+          "clave": "radio_impacto",
+          "valor": 1.5,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Relámpago",
+          "clave": "radio_destello",
+          "valor": 9,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Relámpago",
+          "clave": "semiangulo_mirada",
+          "valor": 45,
+          "unidad": "grados",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Relámpago",
+          "clave": "duracion_cegado_directo",
+          "valor": 1.5,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Relámpago",
+          "clave": "duracion_cegado_visto",
+          "valor": 1,
+          "unidad": "s",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Bala Eléctrica",
+      "elemental": "Voltio",
+      "clase": "Normal",
+      "cargasRonda": 1,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Cada impacto encadena al rival elegible más cercano. Conserva el daño en cada salto y puede continuar mientras encuentre blancos nuevos. Ningún blanco se repite en la misma cadena.",
+      "parametros": [
+        {
+          "entidad": "Bala Eléctrica",
+          "clave": "ventana_activa",
+          "valor": 4,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Bala Eléctrica",
+          "clave": "alcance_por_salto",
+          "valor": 2.5,
+          "unidad": "m",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": [
+        {
+          "clave": "base_de_danio_por_salto",
+          "estado": "PENDIENTE"
+        }
+      ]
+    },
+    {
+      "nombre": "Gran Trueno",
+      "elemental": "Voltio",
+      "clase": "Definitiva",
+      "cargasRonda": 0,
+      "costeDefinitivaPuntos": 7,
+      "comportamiento": "Marca en minimapa una zona grande con aviso breve. Paraliza y vacía el cargador actual de todos los personajes dentro, incluidos usuario y aliados. Conserva la munición de reserva. Puede usarse desde el inicio de la fase activa.",
+      "parametros": [
+        {
+          "entidad": "Gran Trueno",
+          "clave": "aviso",
+          "valor": 0.6,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gran Trueno",
+          "clave": "paralisis",
+          "valor": 2.5,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gran Trueno",
+          "clave": "alcance_marcado",
+          "valor": 32,
+          "unidad": "m",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Gran Trueno",
+          "clave": "radio",
+          "valor": 5.5,
+          "unidad": "m",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Manos Rápidas",
+      "elemental": "Rebob",
+      "clase": "Normal",
+      "cargasRonda": 1,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Aumenta la cadencia y acelera la recarga durante una ventana temporal.",
+      "parametros": [
+        {
+          "entidad": "Manos Rápidas",
+          "clave": "duracion",
+          "valor": 7,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Manos Rápidas",
+          "clave": "cadencia_adicional",
+          "valor": 20,
+          "unidad": "%",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Manos Rápidas",
+          "clave": "reduccion_tiempo_recarga",
+          "valor": 30,
+          "unidad": "%",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    },
+    {
+      "nombre": "Retroceso",
+      "elemental": "Rebob",
+      "clase": "Normal",
+      "cargasRonda": 3,
+      "costeDefinitivaPuntos": 0,
+      "comportamiento": "Controla brevemente un doble para explorar o engañar. El doble carece de daño y el cuerpo real queda expuesto en el origen.",
+      "parametros": [
+        {
+          "entidad": "Retroceso",
+          "clave": "control_doble_por_uso",
+          "valor": 1.5,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Retroceso",
+          "clave": "velocidad_doble_relativa",
+          "valor": 100,
+          "unidad": "%",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": [
+        {
+          "clave": "intervalo_entre_usos",
+          "estado": "PENDIENTE"
+        }
+      ]
+    },
+    {
+      "nombre": "Hipertiempo",
+      "elemental": "Rebob",
+      "clase": "Definitiva",
+      "cargasRonda": 0,
+      "costeDefinitivaPuntos": 7,
+      "comportamiento": "Se mueve a gran velocidad y esquiva un número limitado de impactos de disparo mientras corre. Disparar cancela la protección. Puede recibir daño de zona y deja una estela visible.",
+      "parametros": [
+        {
+          "entidad": "Hipertiempo",
+          "clave": "duracion",
+          "valor": 7,
+          "unidad": "s",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Hipertiempo",
+          "clave": "impactos_evitables_maximos",
+          "valor": 2,
+          "unidad": "impactos",
+          "estado": "Prueba"
+        },
+        {
+          "entidad": "Hipertiempo",
+          "clave": "velocidad_adicional",
+          "valor": 24,
+          "unidad": "%",
+          "estado": "Prueba"
+        }
+      ],
+      "pendientes": []
+    }
+  ],
+  "elementales": [
+    {
+      "nombre": "Prisma",
+      "tipo": "Agua",
+      "rol": "Protectora",
+      "vitalidad": 6,
+      "vidaMaximaReferenciaPV": 840,
+      "versatilidad": 5,
+      "criticoPct": 6,
+      "arma": "Escopeta de combate",
+      "habilidades": [
+        "Neblina",
+        "Ola",
+        "Cárcel Acuática"
+      ],
+      "interacciones": "Ola colocada persiste hasta dispararse, romperse o acabar la ronda. Cárcel Acuática fija el reloj al cerrar, admite disparos desde dentro y solo recibe daño de compañeros de los cautivos desde fuera. Si un cautivo muere por otra fuente, el reloj del otro se mantiene. Si se rompe la burbuja, salen los supervivientes."
+    },
+    {
+      "nombre": "Alca",
+      "tipo": "Agua",
+      "rol": "Escaramuzador",
+      "vitalidad": 4,
+      "vidaMaximaReferenciaPV": 710,
+      "versatilidad": 9,
+      "criticoPct": 5,
+      "arma": "Subfusil",
+      "habilidades": [
+        "Paso Acuático",
+        "Embestida Acuática",
+        "Cuerpo Gaseoso"
+      ],
+      "interacciones": "Cuerpo Gaseoso registra posiciones válidas recorridas por el personaje, separadas por la distancia de la tabla. Presenta hasta el máximo fijado y descarta puntos ocupados o inválidos al confirmar. Sin punto válido o con elección caducada, se mantiene la baja. El reloj de elección comienza al caer."
+    },
+    {
+      "nombre": "Ignio",
+      "tipo": "Fuego",
+      "rol": "Asalto",
+      "vitalidad": 7,
+      "vidaMaximaReferenciaPV": 905,
+      "versatilidad": 3,
+      "criticoPct": 5,
+      "arma": "Ametralladora pesada",
+      "habilidades": [
+        "Llamarada",
+        "Sobrecalentamiento",
+        "Fisión"
+      ],
+      "interacciones": "Los cartuchos de Sobrecalentamiento se añaden temporalmente y se retira el sobrante sin usar al terminar. El disparo vuelve tras el enfriamiento. En Fisión el centro ejecuta a enemigos al descubierto. Para aliados, el centro usa el daño intermedio como base y aplica la reducción de daño aliado. El coste propio se liquida aparte. La rotura del escudo hace vulnerable a Ignio y la muerte cancela la detonación."
+    },
+    {
+      "nombre": "Averno",
+      "tipo": "Fuego",
+      "rol": "Control",
+      "vitalidad": 5,
+      "vidaMaximaReferenciaPV": 775,
+      "versatilidad": 4,
+      "criticoPct": 7,
+      "arma": "Lanzagranadas",
+      "habilidades": [
+        "Cóctel del Diablo",
+        "Fénix",
+        "Gran Sol"
+      ],
+      "interacciones": "Los rastros y charcos de una misma habilidad refrescan duración en el área solapada. Destruir el Fénix devuelve el control al personaje y mantiene el fuego ya colocado. Gran Sol permite marcar las zonas durante la ventana de selección y resuelve las descargas en orden con la separación mínima indicada."
+    },
+    {
+      "nombre": "Brote",
+      "tipo": "Naturaleza",
+      "rol": "Soporte",
+      "vitalidad": 6,
+      "vidaMaximaReferenciaPV": 840,
+      "versatilidad": 6,
+      "criticoPct": 7,
+      "arma": "Pistola básica",
+      "habilidades": [
+        "Raíces Curativas",
+        "Árbol de Sol",
+        "Florecer"
+      ],
+      "interacciones": "Raíces Curativas y Árbol de Sol seleccionan un aliado vivo visible cerca de la mira. Florecer necesita visión del lugar de caída y se interrumpe al morir Brote, al sufrir un estado que impida canalizar o al perder el alcance o la visión."
+    },
+    {
+      "nombre": "Savia",
+      "tipo": "Naturaleza",
+      "rol": "Emboscadora",
+      "vitalidad": 4,
+      "vidaMaximaReferenciaPV": 710,
+      "versatilidad": 6,
+      "criticoPct": 8,
+      "arma": "Doble revólver",
+      "habilidades": [
+        "Raíces Mortífagas",
+        "Árbol Bajo Eclipse",
+        "Marchitar"
+      ],
+      "interacciones": "Raíces Mortífagas se pueden romper antes o después de adherirse. El Árbol Bajo Eclipse elimina mejoras temporales de habilidades al completar la elevación, excluidas las estadísticas pasivas del equipo y la placa. Marchitar sigue a un blanco marcado por la mira y exige visión directa de su cabeza o torso. Niebla y cobertura sólida interrumpen la observación o canalización. Cambiar de blanco reinicia el progreso."
+    },
+    {
+      "nombre": "Monolito",
+      "tipo": "Tierra",
+      "rol": "Tanque",
+      "vitalidad": 10,
+      "vidaMaximaReferenciaPV": 1100,
+      "versatilidad": 2,
+      "criticoPct": 4,
+      "arma": "Minigun",
+      "habilidades": [
+        "Stonehenge",
+        "Tótem",
+        "Gólem"
+      ],
+      "interacciones": "Tótems solapados refrescan el efecto dentro de su cobertura sin acumular ni renovar el escudo agotado. Las rocas de Gólem aplican daño directo al blanco y salpicadura a los demás en radio. El retorno usa la regla porcentual de la tabla, incluso con poca vida inicial."
+    },
+    {
+      "nombre": "Estrato",
+      "tipo": "Tierra",
+      "rol": "Tiradora",
+      "vitalidad": 4,
+      "vidaMaximaReferenciaPV": 710,
+      "versatilidad": 5,
+      "criticoPct": 10,
+      "arma": "Rifle de tirador",
+      "habilidades": [
+        "Piedra en el Camino",
+        "Ojo en la Tierra",
+        "Cañón de Roca"
+      ],
+      "interacciones": "Si dos blancos empatan en distancia a la mira, Piedra en el Camino mantiene la selección previa mientras siga siendo válida. Ojo en la Tierra muestra la vista a Estrato y comparte con el equipo la última posición vista, sin seguimiento tras cobertura. Cañón de Roca solo atraviesa superficies marcadas como penetrables por el mapa y dentro del espesor permitido."
+    },
+    {
+      "nombre": "Voltio",
+      "tipo": "Rayo",
+      "rol": "Iniciador",
+      "vitalidad": 2,
+      "vidaMaximaReferenciaPV": 580,
+      "versatilidad": 8,
+      "criticoPct": 8,
+      "arma": "Pistola pesada",
+      "habilidades": [
+        "Relámpago",
+        "Bala Eléctrica",
+        "Gran Trueno"
+      ],
+      "interacciones": "Bala Eléctrica exige línea libre entre saltos y recalcula un crítico por nuevo blanco. Relámpago exige visión directa hacia el destello para cegar fuera del impacto. Gran Trueno afecta dentro del área aunque el personaje esté tras cobertura."
+    },
+    {
+      "nombre": "Rebob",
+      "tipo": "Rayo",
+      "rol": "Hostigador",
+      "vitalidad": 3,
+      "vidaMaximaReferenciaPV": 645,
+      "versatilidad": 10,
+      "criticoPct": 8,
+      "arma": "Rifle semiautomático",
+      "habilidades": [
+        "Manos Rápidas",
+        "Retroceso",
+        "Hipertiempo"
+      ],
+      "interacciones": "El doble solo se mueve y observa. La estela visual lo distingue y el cuerpo real conserva su exposición. Hipertiempo consume una esquiva al evitar un disparo que habría impactado mientras corre. En una escopeta, los perdigones de un mismo disparo consumen una sola esquiva. Los daños de área pueden alcanzarle."
+    }
+  ],
+  "mejoras": [
+    {
+      "nombre": "Arnés ligero",
+      "gama": "Barata",
+      "costeCreditos": 250,
+      "descripcionVisual": "Arnés de tela gris con hebilla cuadrada y almohadilla verde.",
+      "modificador": {
+        "clave": "vitalidad",
+        "valor": 1,
+        "unidad": "punto",
+        "estado": "Prueba"
+      }
+    },
+    {
+      "nombre": "Cargador equilibrado",
+      "gama": "Barata",
+      "costeCreditos": 300,
+      "descripcionVisual": "Cargador corto azul mate con base blanca de goma.",
+      "modificador": {
+        "clave": "versatilidad",
+        "valor": 1,
+        "unidad": "punto",
+        "estado": "Prueba"
+      }
+    },
+    {
+      "nombre": "Munición reforzada",
+      "gama": "Barata",
+      "costeCreditos": 350,
+      "descripcionVisual": "Paquete cerrado de cartuchos con banda naranja.",
+      "modificador": {
+        "clave": "fuerza",
+        "valor": 4,
+        "unidad": "%",
+        "estado": "Prueba"
+      }
+    },
+    {
+      "nombre": "Mira calibrada",
+      "gama": "Barata",
+      "costeCreditos": 300,
+      "descripcionVisual": "Mira circular compacta con lente violeta.",
+      "modificador": {
+        "clave": "probabilidad_critico",
+        "valor": 3,
+        "unidad": "pp",
+        "estado": "Prueba"
+      }
+    },
+    {
+      "nombre": "Aislante básico",
+      "gama": "Barata",
+      "costeCreditos": 300,
+      "descripcionVisual": "Ficha hexagonal blanca de cerámica con borde turquesa.",
+      "modificador": {
+        "clave": "daño_elemental",
+        "valor": 3,
+        "unidad": "pp",
+        "estado": "Prueba"
+      }
+    },
+    {
+      "nombre": "Arnés de campo",
+      "gama": "Media",
+      "costeCreditos": 1150,
+      "descripcionVisual": "Arnés de lona oliva cruzada con dos hebillas de acero.",
+      "modificador": {
+        "clave": "vitalidad",
+        "valor": 2,
+        "unidad": "puntos",
+        "estado": "Prueba"
+      }
+    },
+    {
+      "nombre": "Equipo de maniobra",
+      "gama": "Media",
+      "costeCreditos": 1200,
+      "descripcionVisual": "Par de módulos de tobillo con muelles visibles y cierres azules.",
+      "modificador": {
+        "clave": "versatilidad",
+        "valor": 2,
+        "unidad": "puntos",
+        "estado": "Prueba"
+      }
+    },
+    {
+      "nombre": "Munición de alto impacto",
+      "gama": "Media",
+      "costeCreditos": 1350,
+      "descripcionVisual": "Estuche rígido color cobre con ranuras y cierre negro.",
+      "modificador": {
+        "clave": "fuerza",
+        "valor": 7,
+        "unidad": "%",
+        "estado": "Prueba"
+      }
+    },
+    {
+      "nombre": "Óptica afinada",
+      "gama": "Media",
+      "costeCreditos": 1250,
+      "descripcionVisual": "Visor rectangular de doble lente ámbar.",
+      "modificador": {
+        "clave": "probabilidad_critico",
+        "valor": 5,
+        "unidad": "pp",
+        "estado": "Prueba"
+      }
+    },
+    {
+      "nombre": "Revestimiento táctico",
+      "gama": "Media",
+      "costeCreditos": 1300,
+      "descripcionVisual": "Parche flexible de escamas gris oscuro con borde plateado.",
+      "modificador": {
+        "clave": "defensa",
+        "valor": 6,
+        "unidad": "pp",
+        "estado": "Prueba"
+      }
+    },
+    {
+      "nombre": "Arnés pesado",
+      "gama": "Cara",
+      "costeCreditos": 2400,
+      "descripcionVisual": "Arnés carmesí con placas curvas y cierre verde luminoso.",
+      "modificador": {
+        "clave": "vitalidad",
+        "valor": 3,
+        "unidad": "puntos",
+        "estado": "Prueba"
+      }
+    },
+    {
+      "nombre": "Equipo de movilidad",
+      "gama": "Cara",
+      "costeCreditos": 2450,
+      "descripcionVisual": "Botas ligeras con aletas cortas y guías cian luminosas.",
+      "modificador": {
+        "clave": "versatilidad",
+        "valor": 3,
+        "unidad": "puntos",
+        "estado": "Prueba"
+      }
+    },
+    {
+      "nombre": "Munición de precisión",
+      "gama": "Cara",
+      "costeCreditos": 2700,
+      "descripcionVisual": "Estuche negro alargado con compartimentos dorados.",
+      "modificador": {
+        "clave": "fuerza",
+        "valor": 10,
+        "unidad": "%",
+        "estado": "Prueba"
+      }
+    },
+    {
+      "nombre": "Revestimiento compuesto",
+      "gama": "Cara",
+      "costeCreditos": 2600,
+      "descripcionVisual": "Lámina oscura de capas superpuestas y núcleo opalino.",
+      "modificador": {
+        "clave": "defensa",
+        "valor": 10,
+        "unidad": "pp",
+        "estado": "Prueba"
+      }
+    },
+    {
+      "nombre": "Núcleo elemental",
+      "gama": "Cara",
+      "costeCreditos": 2550,
+      "descripcionVisual": "Prisma translúcido suspendido en un aro con luces de colores.",
+      "modificador": {
+        "clave": "daño_elemental",
+        "valor": 8,
+        "unidad": "pp",
+        "estado": "Prueba"
+      }
+    }
+  ],
+  "placas": [
+    {
+      "nombre": "Ligera",
+      "costeCreditos": 250,
+      "absorcionVidaMaximaPct": 12,
+      "roturaDanioCapacidadPct": 80,
+      "reduccionElementalRecibidaPP": 0,
+      "descripcionVisual": "Placa delgada de esquinas redondeadas, color pizarra y banda blanca."
+    },
+    {
+      "nombre": "Aislante",
+      "costeCreditos": 350,
+      "absorcionVidaMaximaPct": 8,
+      "roturaDanioCapacidadPct": 90,
+      "reduccionElementalRecibidaPP": 5,
+      "descripcionVisual": "Placa de cerámica marfil con canales turquesa y bordes de goma."
+    },
+    {
+      "nombre": "Reforzada",
+      "costeCreditos": 450,
+      "absorcionVidaMaximaPct": 18,
+      "roturaDanioCapacidadPct": 75,
+      "reduccionElementalRecibidaPP": 0,
+      "descripcionVisual": "Placa gruesa de acero oscuro con costillas visibles y esquinas cobrizas."
+    }
+  ],
+  "pendientes": [
+    {
+      "clave": "identificadores_tecnicos_definitivos",
+      "estado": "PENDIENTE"
+    },
+    {
+      "clave": "velocidad_base_movimiento",
+      "estado": "PENDIENTE"
+    },
+    {
+      "clave": "objetivo_de_plantado_identidad",
+      "estado": "PENDIENTE"
+    }
+  ]
+}

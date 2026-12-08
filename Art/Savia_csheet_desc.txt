@@ -1,0 +1,9 @@
+Savia · Naturaleza · Emboscadora
+
+Hoja de diseño de personaje original para ELEMENTALFPS, un FPS competitivo estilizado. Mostrar al mismo personaje de cuerpo entero en vistas ortográficas frontal, lateral y trasera, más una vista en tres cuartos. Usar pose neutra en las vistas ortográficas, misma escala, silueta, facciones y ropa en todas ellas. Dejar visibles manos y calzado. Fondo gris claro, luz uniforme, bordes claros, sin texto ni logotipos. Estética apta para adolescentes.
+
+Gemela de Brote, con la misma cara ovalada, pecas sobre la nariz y pelo castaño. Pelo suelto, mirada triste, maquillaje gótico y ropa amplia con dobladillos rotos. Broche de semilla en el cinturón. Pocas raíces gruesas y marchitas se integran en hombro y abdomen con transiciones suaves de corteza, sin heridas ni sangre. Paleta gris ceniza, berenjena y marrón seco.
+
+En recuadros aparte, mostrar accesorios y efectos. Detalle de las raíces oscuras y del broche. Mostrar Raíces Mortífagas como una trampa vegetal, Árbol Bajo Eclipse mediante ramas elevadas y Marchitar mediante hojas secas alrededor de la marca.
+
+Mostrar el arma por separado como accesorio visual del personaje. Dos revólveres ficticios de silueta coherente entre sí.

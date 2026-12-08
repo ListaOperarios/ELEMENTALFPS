@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ce0ffd50f243a7449b0cdf237ab9fe9, type: 3}
+  m_Name: Savia
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Elemental
+  datos:
+    nombre: Savia
+    tipo: Naturaleza
+    rol: Emboscadora
+    arma: "Doble rev\xF3lver"
+    vitalidad: 4
+    vidaMaximaReferenciaPV: 710
+    versatilidad: 6
+    criticoPct: 8
+    habilidades:
+    - "Ra\xEDces Mort\xEDfagas"
+    - "\xC1rbol Bajo Eclipse"
+    - Marchitar
+    interacciones: "Ra\xEDces Mort\xEDfagas se pueden romper antes o despu\xE9s de adherirse. El \xC1rbol Bajo Eclipse elimina mejoras temporales de habilidades al completar la elevaci\xF3n, excluidas las estad\xEDsticas pasivas del equipo y la placa. Marchitar sigue a un blanco marcado por la mira y exige visi\xF3n directa de su cabeza o torso. Niebla y cobertura s\xF3lida interrumpen la observaci\xF3n o canalizaci\xF3n. Cambiar de blanco reinicia el progreso."
+  armaIncorporada: {fileID: 11400000, guid: addbc0e5e2debb040b3e2a86b6a7b721, type: 2}
+  habilidades:
+  - {fileID: 11400000, guid: bbb4be4938f36a14b8a65764659dcfbb, type: 2}
+  - {fileID: 11400000, guid: 97c841c1ad045904b8cb4b4437fd6164, type: 2}
+  - {fileID: 11400000, guid: 3514145e9b042d442b81018898c10a85, type: 2}

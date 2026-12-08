@@ -1,0 +1,9 @@
+Estrato · Tierra · Tiradora
+
+Hoja de diseño de personaje original para ELEMENTALFPS, un FPS competitivo estilizado. Mostrar al mismo personaje de cuerpo entero en vistas ortográficas frontal, lateral y trasera, más una vista en tres cuartos. Usar pose neutra en las vistas ortográficas, misma escala, silueta, facciones y ropa en todas ellas. Dejar visibles manos y calzado. Fondo gris claro, luz uniforme, bordes claros, sin texto ni logotipos. Estética apta para adolescentes.
+
+Exploradora de campo con chaqueta corta arena, pañuelo al cuello, guantes gastados, pantalón con rodilleras, cuerda enrollada y botas polvorientas. Pelo recogido hacia un lado, mirada atenta y postura de exploración. Muestras minerales y cámara plegable en el cinturón.
+
+En recuadros aparte, mostrar accesorios y efectos. Mostrar la cámara mineral de Ojo en la Tierra, una piedra pequeña para Piedra en el Camino y la transformación de Cañón de Roca con placas minerales que envuelven el arma.
+
+Mostrar el arma por separado como accesorio visual del personaje. Rifle de tirador ficticio de silueta alargada, con una variante visual mineral para la habilidad.

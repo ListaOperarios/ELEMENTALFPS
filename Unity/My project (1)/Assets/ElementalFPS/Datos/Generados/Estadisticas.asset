@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a47687370762734ba890b9001ec8a6e, type: 3}
+  m_Name: Estadisticas
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Estadisticas
+  parametros:
+  - entidad: "Da\xF1o Elemental"
+    clave: puntos_iniciales
+    unidad: pp
+    estado: Prueba
+    valor: 0
+  - entidad: Afinidad
+    clave: multiplicador_minimo
+    unidad: factor
+    estado: Prueba
+    valor: 0
+  - entidad: Defensa
+    clave: reduccion_maxima
+    unidad: '%'
+    estado: Prueba
+    valor: 100
+  - entidad: Vitalidad
+    clave: puntos_base_formula
+    unidad: PV
+    estado: Acordado
+    valor: 450
+  - entidad: Vitalidad
+    clave: vida_por_punto
+    unidad: PV
+    estado: Acordado
+    valor: 65
+  - entidad: Vitalidad
+    clave: minimo_base_de_prueba
+    unidad: puntos
+    estado: Prueba
+    valor: 2
+  - entidad: Vitalidad
+    clave: maximo_base_de_prueba
+    unidad: puntos
+    estado: Prueba
+    valor: 10
+  - entidad: Vitalidad
+    clave: vida_minima_de_prueba
+    unidad: PV
+    estado: Prueba
+    valor: 580
+  - entidad: Vitalidad
+    clave: vida_maxima_de_prueba
+    unidad: PV
+    estado: Prueba
+    valor: 1100
+  - entidad: Versatilidad
+    clave: referencia
+    unidad: puntos
+    estado: Prueba
+    valor: 5
+  - entidad: Versatilidad
+    clave: velocidad_por_punto
+    unidad: '%'
+    estado: Prueba
+    valor: 2
+  - entidad: Versatilidad
+    clave: tiempo_recarga_por_punto
+    unidad: '%'
+    estado: Prueba
+    valor: -3
+  - entidad: "Cr\xEDtico"
+    clave: probabilidad_base_minima
+    unidad: '%'
+    estado: Prueba
+    valor: 4
+  - entidad: "Cr\xEDtico"
+    clave: probabilidad_base_maxima
+    unidad: '%'
+    estado: Prueba
+    valor: 10
+  - entidad: "Cr\xEDtico"
+    clave: rango_automaticas_minimo
+    unidad: '%'
+    estado: Prueba
+    valor: 4
+  - entidad: "Cr\xEDtico"
+    clave: rango_automaticas_maximo
+    unidad: '%'
+    estado: Prueba
+    valor: 6
+  - entidad: "Cr\xEDtico"
+    clave: rango_armas_lentas_minimo
+    unidad: '%'
+    estado: Prueba
+    valor: 7
+  - entidad: "Cr\xEDtico"
+    clave: rango_armas_lentas_maximo
+    unidad: '%'
+    estado: Prueba
+    valor: 10
+  - entidad: "Cr\xEDtico"
+    clave: "da\xF1o_adicional"
+    unidad: '%'
+    estado: Prueba
+    valor: 20
+  - entidad: "Cr\xEDtico"
+    clave: tope_compras_normales
+    unidad: '%'
+    estado: Prueba
+    valor: 15
+  - entidad: Defensa
+    clave: valor_inicial
+    unidad: '%'
+    estado: Acordado
+    valor: 0
+  - entidad: Armas de bala
+    clave: caida_lineal_hasta_multiplo_alcance_optimo
+    unidad: factor
+    estado: Prueba
+    valor: 2
+  - entidad: Armas de bala
+    clave: "da\xF1o_minimo_por_distancia"
+    unidad: '%'
+    estado: Prueba
+    valor: 65
+  - entidad: Movimiento
+    clave: tope_bonificacion_total
+    unidad: '%'
+    estado: Prueba
+    valor: 35
+  - entidad: Recarga
+    clave: reduccion_total_maxima
+    unidad: '%'
+    estado: Prueba
+    valor: 50
+  pendientes:
+  - clave: identificadores_tecnicos_definitivos
+    estado: PENDIENTE
+  - clave: velocidad_base_movimiento
+    estado: PENDIENTE
+  - clave: objetivo_de_plantado_identidad
+    estado: PENDIENTE

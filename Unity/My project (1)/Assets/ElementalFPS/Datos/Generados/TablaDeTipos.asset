@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7840f9521dc6f7747b0370e53a41f92b, type: 3}
+  m_Name: TablaDeTipos
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.TablaDeTipos
+  afinidades:
+  - atacante: Agua
+    receptor: Agua
+    multiplicador: 1
+  - atacante: Agua
+    receptor: Fuego
+    multiplicador: 1.15
+  - atacante: Agua
+    receptor: Naturaleza
+    multiplicador: 1
+  - atacante: Agua
+    receptor: Tierra
+    multiplicador: 1
+  - atacante: Agua
+    receptor: Rayo
+    multiplicador: 0.86
+  - atacante: Fuego
+    receptor: Agua
+    multiplicador: 0.86
+  - atacante: Fuego
+    receptor: Fuego
+    multiplicador: 1
+  - atacante: Fuego
+    receptor: Naturaleza
+    multiplicador: 1.15
+  - atacante: Fuego
+    receptor: Tierra
+    multiplicador: 1
+  - atacante: Fuego
+    receptor: Rayo
+    multiplicador: 1
+  - atacante: Naturaleza
+    receptor: Agua
+    multiplicador: 1
+  - atacante: Naturaleza
+    receptor: Fuego
+    multiplicador: 0.86
+  - atacante: Naturaleza
+    receptor: Naturaleza
+    multiplicador: 1
+  - atacante: Naturaleza
+    receptor: Tierra
+    multiplicador: 1.15
+  - atacante: Naturaleza
+    receptor: Rayo
+    multiplicador: 1
+  - atacante: Tierra
+    receptor: Agua
+    multiplicador: 1
+  - atacante: Tierra
+    receptor: Fuego
+    multiplicador: 1
+  - atacante: Tierra
+    receptor: Naturaleza
+    multiplicador: 0.86
+  - atacante: Tierra
+    receptor: Tierra
+    multiplicador: 1
+  - atacante: Tierra
+    receptor: Rayo
+    multiplicador: 1.15
+  - atacante: Rayo
+    receptor: Agua
+    multiplicador: 1.15
+  - atacante: Rayo
+    receptor: Fuego
+    multiplicador: 1
+  - atacante: Rayo
+    receptor: Naturaleza
+    multiplicador: 1
+  - atacante: Rayo
+    receptor: Tierra
+    multiplicador: 0.86
+  - atacante: Rayo
+    receptor: Rayo
+    multiplicador: 1

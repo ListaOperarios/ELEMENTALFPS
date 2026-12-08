@@ -1,0 +1,232 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 282a76723cd85144d818863ae037fdbc, type: 3}
+  m_Name: Catalogo
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Catalogo
+  revision: GDD v1.1
+  elementales:
+  - {fileID: 11400000, guid: a3199dbc8744a4b47825aeaf0b9ce7c5, type: 2}
+  - {fileID: 11400000, guid: 2831939d20251fa438bcb08eab8d3207, type: 2}
+  - {fileID: 11400000, guid: eafe2a6f08c58bf4fa7c2f609f0fccef, type: 2}
+  - {fileID: 11400000, guid: 39ed02b28dd37964095ff75a752b365f, type: 2}
+  - {fileID: 11400000, guid: b6eab128489af5c489704cf19a7ae898, type: 2}
+  - {fileID: 11400000, guid: 645499bd62ebb2f4d9acca2fa6a32f82, type: 2}
+  - {fileID: 11400000, guid: ffaaf98266207ac409a3434d6dbf629e, type: 2}
+  - {fileID: 11400000, guid: 42eac65fc02c605418f1563e907584f2, type: 2}
+  - {fileID: 11400000, guid: 8127ef4fec50e934fa2a863b2a18f3e0, type: 2}
+  - {fileID: 11400000, guid: 827e3f831e9280a4f9dc3838353819ae, type: 2}
+  armas:
+  - {fileID: 11400000, guid: bf355f303e623d04389ac7d8f1f2e1ce, type: 2}
+  - {fileID: 11400000, guid: 000af4f0d1c261847a8385af8e969d42, type: 2}
+  - {fileID: 11400000, guid: ff3f15fdaa8b0c7499a472c7684e36a8, type: 2}
+  - {fileID: 11400000, guid: fd870cb4ce9ed274dbdc6862c0568aaa, type: 2}
+  - {fileID: 11400000, guid: 20ddf1f87428a3f4eb1cfc313ff3117d, type: 2}
+  - {fileID: 11400000, guid: addbc0e5e2debb040b3e2a86b6a7b721, type: 2}
+  - {fileID: 11400000, guid: 673df4f331974f440a727ae1f61669f5, type: 2}
+  - {fileID: 11400000, guid: eb28baac4af09734097074d8e364bf77, type: 2}
+  - {fileID: 11400000, guid: ca56ef99da000594da9a9f125004a47c, type: 2}
+  - {fileID: 11400000, guid: 3ade7ef493be1c140be86090f99cdd17, type: 2}
+  habilidades:
+  - {fileID: 11400000, guid: 79daa6a59eef1944bbb2f0d844656e01, type: 2}
+  - {fileID: 11400000, guid: 7b9c36fa66a77fc4e83e0e2bf175d143, type: 2}
+  - {fileID: 11400000, guid: a827ac2f364810c4791fcb3fac84667f, type: 2}
+  - {fileID: 11400000, guid: 2029c4841d924e54ab05640bc7164a4e, type: 2}
+  - {fileID: 11400000, guid: d87daff022e08204dbe31385dff8ca4d, type: 2}
+  - {fileID: 11400000, guid: aef9d2a3c0e7e0241bfc391dd6237f72, type: 2}
+  - {fileID: 11400000, guid: f65916ccb1eeb1c45932994b0927847a, type: 2}
+  - {fileID: 11400000, guid: 4b60652a01ba3e84cb4542b7e762c620, type: 2}
+  - {fileID: 11400000, guid: 7f269495d62cceb4882700d272e8571f, type: 2}
+  - {fileID: 11400000, guid: 2d9c35eadbfc723438d621ee73473da9, type: 2}
+  - {fileID: 11400000, guid: a66d2b5dcefade2469695a17aeffddc4, type: 2}
+  - {fileID: 11400000, guid: 72d6d780637e4eb49b3b0ef91b709bdb, type: 2}
+  - {fileID: 11400000, guid: 9320f3c3f3d7457478f97a9d73f27fd0, type: 2}
+  - {fileID: 11400000, guid: 2cee01a65c4728a43b70631fc51fbd5f, type: 2}
+  - {fileID: 11400000, guid: a2a1a9c2ce0a3c1439bd99f74407c7d7, type: 2}
+  - {fileID: 11400000, guid: bbb4be4938f36a14b8a65764659dcfbb, type: 2}
+  - {fileID: 11400000, guid: 97c841c1ad045904b8cb4b4437fd6164, type: 2}
+  - {fileID: 11400000, guid: 3514145e9b042d442b81018898c10a85, type: 2}
+  - {fileID: 11400000, guid: 301d9bb7353a26c48bd291f78fa4c27c, type: 2}
+  - {fileID: 11400000, guid: c47ec8ce6a9d7364680eefbc9c9b2be1, type: 2}
+  - {fileID: 11400000, guid: b6f4488a5644f3947bab92f21331a626, type: 2}
+  - {fileID: 11400000, guid: 836e7de7adc227a4aa8fe2113ec88311, type: 2}
+  - {fileID: 11400000, guid: 7475447294cf81848914aada46dfd881, type: 2}
+  - {fileID: 11400000, guid: 7c5b1c24397b90f45990abe5c57e5f36, type: 2}
+  - {fileID: 11400000, guid: 1fe46445a6597fd409050062d164d06a, type: 2}
+  - {fileID: 11400000, guid: e014ae19bbe8b3e4b9cc952121da49f9, type: 2}
+  - {fileID: 11400000, guid: 783e1ef1c89181a45960fc53eeab94c4, type: 2}
+  - {fileID: 11400000, guid: 601e426895f1e8b41b1d1ec72ed0a71b, type: 2}
+  - {fileID: 11400000, guid: 73dad182e75791044af9e3f63827944f, type: 2}
+  - {fileID: 11400000, guid: 3621fb08438bbd940a1a07a7b2eebfc5, type: 2}
+  mejorasTienda:
+  - {fileID: 11400000, guid: c965d6578fb488047a809f9769e96ad3, type: 2}
+  - {fileID: 11400000, guid: 41444a621c510dd45bc4f7e8890902f8, type: 2}
+  - {fileID: 11400000, guid: e0c2ffd1af56d6d43a8b3fe596d1b3e0, type: 2}
+  - {fileID: 11400000, guid: 29e779159276f544b8d13bc1b14c36b3, type: 2}
+  - {fileID: 11400000, guid: ca7629eddc214924e8c54055d1395e8a, type: 2}
+  - {fileID: 11400000, guid: 8a9790b59db2fbf4fb235df730459a93, type: 2}
+  - {fileID: 11400000, guid: a294dd51e1fe66b4d83403e42c4b5c9b, type: 2}
+  - {fileID: 11400000, guid: a20ad0a647ef8c74bbc177de8c829c40, type: 2}
+  - {fileID: 11400000, guid: 0cb4299fd545a134abd3faa6cc10a353, type: 2}
+  - {fileID: 11400000, guid: 9b8001a02712b23439b313d97dca797a, type: 2}
+  - {fileID: 11400000, guid: 13f84f5a867894f4c8b16c438645b875, type: 2}
+  - {fileID: 11400000, guid: 24e8f3baa6e33a3448259eea99448de6, type: 2}
+  - {fileID: 11400000, guid: 53d1954380f772643b28b0dd4b8d3c41, type: 2}
+  - {fileID: 11400000, guid: fb6f83916e9b6af43b9f9c236d53f0a1, type: 2}
+  - {fileID: 11400000, guid: 3e4c2bca7f5be6944a1c7a325dcd18ed, type: 2}
+  placas:
+  - {fileID: 11400000, guid: cb835c1c7760d2c4abec476a337a85a3, type: 2}
+  - {fileID: 11400000, guid: 986139cc84fd41044a63f4a81354b9a9, type: 2}
+  - {fileID: 11400000, guid: fc4f385c447fa544ab43146a50a3564d, type: 2}
+  tablaDeTipos: {fileID: 11400000, guid: 4fa11e0fd8864d8458a00be83a0bcfc4, type: 2}
+  estadisticas: {fileID: 11400000, guid: 3bbe71efa74aedd4ebcfb31331c7f90e, type: 2}
+  economia:
+  - entidad: Compra
+    clave: huecos_compartidos
+    unidad: huecos
+    estado: Prueba
+    valor: 2
+  - entidad: Compra
+    clave: placas_maximas
+    unidad: placa
+    estado: Prueba
+    valor: 1
+  - entidad: "Econom\xEDa"
+    clave: saldo_inicial
+    unidad: "cr\xE9ditos"
+    estado: Prueba
+    valor: 650
+  - entidad: "Econom\xEDa"
+    clave: ingreso_por_cierre
+    unidad: "cr\xE9ditos"
+    estado: Prueba
+    valor: 300
+  - entidad: "Econom\xEDa"
+    clave: ingreso_por_victoria_adicional
+    unidad: "cr\xE9ditos"
+    estado: Prueba
+    valor: 50
+  - entidad: "Econom\xEDa"
+    clave: ingreso_por_eliminacion
+    unidad: "cr\xE9ditos"
+    estado: Prueba
+    valor: 0
+  - entidad: "Econom\xEDa"
+    clave: ingreso_por_objetivo
+    unidad: "cr\xE9ditos"
+    estado: Prueba
+    valor: 0
+  partida:
+  - entidad: Formato 2v2
+    clave: jugadores_por_equipo
+    unidad: jugadores
+    estado: Acordado
+    valor: 2
+  - entidad: Formato 4v4
+    clave: jugadores_por_equipo
+    unidad: jugadores
+    estado: Acordado
+    valor: 4
+  - entidad: Personalizada
+    clave: jugadores_totales_maximos
+    unidad: jugadores
+    estado: Acordado
+    valor: 4
+  - entidad: "Selecci\xF3n"
+    clave: elementales_del_mismo_tipo_maximos
+    unidad: por equipo
+    estado: Acordado
+    valor: 1
+  - entidad: Ronda
+    clave: vidas_iniciales
+    unidad: por personaje
+    estado: Acordado
+    valor: 1
+  - entidad: Ronda
+    clave: regresos_maximos
+    unidad: por personaje
+    estado: Acordado
+    valor: 1
+  - entidad: Mapas
+    clave: cantidad_beta
+    unidad: mapas
+    estado: Acordado
+    valor: 2
+  - entidad: Partida
+    clave: duracion_media_objetivo
+    unidad: min
+    estado: Prueba
+    valor: 20
+  - entidad: Partida
+    clave: rondas_para_ganar
+    unidad: rondas
+    estado: Prueba
+    valor: 8
+  - entidad: Partida
+    clave: cambio_de_lado_despues_de
+    unidad: rondas
+    estado: Prueba
+    valor: 7
+  - entidad: Partida
+    clave: rondas_maximas
+    unidad: rondas
+    estado: Prueba
+    valor: 15
+  - entidad: Compra
+    clave: duracion
+    unidad: s
+    estado: Prueba
+    valor: 20
+  - entidad: Combate
+    clave: duracion_antes_del_plantado
+    unidad: s
+    estado: Prueba
+    valor: 90
+  - entidad: Artefacto
+    clave: plantado
+    unidad: s
+    estado: Prueba
+    valor: 4
+  - entidad: Artefacto
+    clave: tiempo_hasta_detonacion
+    unidad: s
+    estado: Prueba
+    valor: 35
+  - entidad: Artefacto
+    clave: desactivacion
+    unidad: s
+    estado: Prueba
+    valor: 6
+  - entidad: Cierre
+    clave: duracion
+    unidad: s
+    estado: Prueba
+    valor: 5
+  - entidad: Definitiva
+    clave: puntos_inicio_partida
+    unidad: puntos
+    estado: Prueba
+    valor: 0
+  - entidad: Definitiva
+    clave: puntos_por_eliminacion
+    unidad: punto
+    estado: Prueba
+    valor: 1
+  - entidad: Definitiva
+    clave: puntos_por_cierre_de_ronda
+    unidad: punto
+    estado: Prueba
+    valor: 1
+  - entidad: Definitiva
+    clave: usos_maximos_por_ronda
+    unidad: uso
+    estado: Prueba
+    valor: 1

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18d4a911249e980459b40fbfd7ca3d4d, type: 3}
+  m_Name: Florecer
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Habilidad
+  datos:
+    nombre: Florecer
+    elemental: Brote
+    clase: Definitiva
+    cargasRonda: 0
+    costeDefinitivaPuntos: 8
+    comportamiento: "Canaliza junto al lugar de ca\xEDda y revive al aliado con un porcentaje de su vida m\xE1xima. La floraci\xF3n avisa mientras ocurre."
+    parametros:
+    - entidad: Florecer
+      clave: canalizacion
+      unidad: s
+      estado: Prueba
+      valor: 2
+    - entidad: Florecer
+      clave: vida_maxima_al_volver
+      unidad: '%'
+      estado: Prueba
+      valor: 50
+    - entidad: Florecer
+      clave: alcance
+      unidad: m
+      estado: Prueba
+      valor: 2.5
+    pendientes: []

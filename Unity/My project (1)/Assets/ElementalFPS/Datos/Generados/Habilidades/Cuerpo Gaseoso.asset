@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18d4a911249e980459b40fbfd7ca3d4d, type: 3}
+  m_Name: Cuerpo Gaseoso
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Habilidad
+  datos:
+    nombre: Cuerpo Gaseoso
+    elemental: Alca
+    clase: Definitiva
+    cargasRonda: 0
+    costeDefinitivaPuntos: 8
+    comportamiento: "Si muere durante la ventana activa, elige un lugar recorrido en la ronda y reaparece all\xED. El vapor anticipa la aparici\xF3n en la versi\xF3n de prueba."
+    parametros:
+    - entidad: Cuerpo Gaseoso
+      clave: ventana_muerte
+      unidad: s
+      estado: Prueba
+      valor: 6
+    - entidad: Cuerpo Gaseoso
+      clave: puntos_reaparicion_maximos
+      unidad: puntos
+      estado: Prueba
+      valor: 3
+    - entidad: Cuerpo Gaseoso
+      clave: aviso_vapor
+      unidad: s
+      estado: Prueba
+      valor: 1
+    - entidad: Cuerpo Gaseoso
+      clave: vida_maxima_al_volver
+      unidad: '%'
+      estado: Prueba
+      valor: 50
+    - entidad: Cuerpo Gaseoso
+      clave: tiempo_eleccion_tras_caer
+      unidad: s
+      estado: Prueba
+      valor: 4
+    - entidad: Cuerpo Gaseoso
+      clave: separacion_puntos_minima
+      unidad: m
+      estado: Prueba
+      valor: 6
+    pendientes: []

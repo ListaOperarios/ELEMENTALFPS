@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ce0ffd50f243a7449b0cdf237ab9fe9, type: 3}
+  m_Name: Averno
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Elemental
+  datos:
+    nombre: Averno
+    tipo: Fuego
+    rol: Control
+    arma: Lanzagranadas
+    vitalidad: 5
+    vidaMaximaReferenciaPV: 775
+    versatilidad: 4
+    criticoPct: 7
+    habilidades:
+    - "C\xF3ctel del Diablo"
+    - "F\xE9nix"
+    - Gran Sol
+    interacciones: "Los rastros y charcos de una misma habilidad refrescan duraci\xF3n en el \xE1rea solapada. Destruir el F\xE9nix devuelve el control al personaje y mantiene el fuego ya colocado. Gran Sol permite marcar las zonas durante la ventana de selecci\xF3n y resuelve las descargas en orden con la separaci\xF3n m\xEDnima indicada."
+  armaIncorporada: {fileID: 11400000, guid: fd870cb4ce9ed274dbdc6862c0568aaa, type: 2}
+  habilidades:
+  - {fileID: 11400000, guid: 2d9c35eadbfc723438d621ee73473da9, type: 2}
+  - {fileID: 11400000, guid: a66d2b5dcefade2469695a17aeffddc4, type: 2}
+  - {fileID: 11400000, guid: 72d6d780637e4eb49b3b0ef91b709bdb, type: 2}

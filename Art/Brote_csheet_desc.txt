@@ -1,0 +1,9 @@
+Brote · Naturaleza · Soporte
+
+Hoja de diseño de personaje original para ELEMENTALFPS, un FPS competitivo estilizado. Mostrar al mismo personaje de cuerpo entero en vistas ortográficas frontal, lateral y trasera, más una vista en tres cuartos. Usar pose neutra en las vistas ortográficas, misma escala, silueta, facciones y ropa en todas ellas. Dejar visibles manos y calzado. Fondo gris claro, luz uniforme, bordes claros, sin texto ni logotipos. Estética apta para adolescentes.
+
+Gemela de Savia, con la misma cara ovalada, pecas sobre la nariz y pelo castaño. Expresión alegre y dos moños. Chaqueta corta clara, riñonera de herbolaria, sobres de semillas y cinturón con pequeñas macetas. Raíces muy finas entre hebillas y costuras, con hojas nuevas. Paleta verde hoja, crema y terracota.
+
+En recuadros aparte, mostrar accesorios y efectos. Detalle de macetas y del broche de semilla que lleva en el pecho. Mostrar Raíces Curativas mediante raíces luminosas, Árbol de Sol mediante un brote protector y Florecer mediante una floración visible.
+
+Mostrar el arma por separado como accesorio visual del personaje. Pistola básica ficticia de silueta compacta.

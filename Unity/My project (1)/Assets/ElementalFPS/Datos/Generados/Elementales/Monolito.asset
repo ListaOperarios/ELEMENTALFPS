@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ce0ffd50f243a7449b0cdf237ab9fe9, type: 3}
+  m_Name: Monolito
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Elemental
+  datos:
+    nombre: Monolito
+    tipo: Tierra
+    rol: Tanque
+    arma: Minigun
+    vitalidad: 10
+    vidaMaximaReferenciaPV: 1100
+    versatilidad: 2
+    criticoPct: 4
+    habilidades:
+    - Stonehenge
+    - "T\xF3tem"
+    - "G\xF3lem"
+    interacciones: "T\xF3tems solapados refrescan el efecto dentro de su cobertura sin acumular ni renovar el escudo agotado. Las rocas de G\xF3lem aplican da\xF1o directo al blanco y salpicadura a los dem\xE1s en radio. El retorno usa la regla porcentual de la tabla, incluso con poca vida inicial."
+  armaIncorporada: {fileID: 11400000, guid: 673df4f331974f440a727ae1f61669f5, type: 2}
+  habilidades:
+  - {fileID: 11400000, guid: 301d9bb7353a26c48bd291f78fa4c27c, type: 2}
+  - {fileID: 11400000, guid: c47ec8ce6a9d7364680eefbc9c9b2be1, type: 2}
+  - {fileID: 11400000, guid: b6f4488a5644f3947bab92f21331a626, type: 2}

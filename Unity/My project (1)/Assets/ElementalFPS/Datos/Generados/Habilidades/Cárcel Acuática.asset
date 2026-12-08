@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18d4a911249e980459b40fbfd7ca3d4d, type: 3}
+  m_Name: "C\xE1rcel Acu\xE1tica"
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Habilidad
+  datos:
+    nombre: "C\xE1rcel Acu\xE1tica"
+    elemental: Prisma
+    clase: Definitiva
+    cargasRonda: 0
+    costeDefinitivaPuntos: 8
+    comportamiento: "Atrapa y acaba ejecutando a los cautivos. Con el m\xE1ximo de cautivos tarda el doble. Los cautivos pueden disparar y sus compa\xF1eros pueden romper la c\xE1rcel desde fuera."
+    parametros:
+    - entidad: "C\xE1rcel Acu\xE1tica"
+      clave: cautivos_maximos
+      unidad: personajes
+      estado: Acordado
+      valor: 2
+    - entidad: "C\xE1rcel Acu\xE1tica"
+      clave: ejecucion_un_cautivo
+      unidad: s
+      estado: Prueba
+      valor: 3
+    - entidad: "C\xE1rcel Acu\xE1tica"
+      clave: ejecucion_dos_cautivos
+      unidad: s
+      estado: Prueba
+      valor: 6
+    - entidad: "C\xE1rcel Acu\xE1tica"
+      clave: alcance
+      unidad: m
+      estado: Prueba
+      valor: 14
+    - entidad: "C\xE1rcel Acu\xE1tica"
+      clave: radio_captura
+      unidad: m
+      estado: Prueba
+      valor: 2.1
+    - entidad: "C\xE1rcel Acu\xE1tica"
+      clave: resistencia
+      unidad: PV
+      estado: Prueba
+      valor: 420
+    pendientes: []

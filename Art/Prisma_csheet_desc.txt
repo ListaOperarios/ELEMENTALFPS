@@ -1,0 +1,9 @@
+Prisma · Agua · Protectora
+
+Hoja de diseño de personaje original para ELEMENTALFPS, un FPS competitivo estilizado. Mostrar al mismo personaje de cuerpo entero en vistas ortográficas frontal, lateral y trasera, más una vista en tres cuartos. Usar pose neutra en las vistas ortográficas, misma escala, silueta, facciones y ropa en todas ellas. Dejar visibles manos y calzado. Fondo gris claro, luz uniforme, bordes claros, sin texto ni logotipos. Estética apta para adolescentes.
+
+Mujer surfista con actitud segura y cercana. Trenzas largas con mechas prismarina. Ropa veraniega de surf con top deportivo de neopreno, pantalones cortos y calzado acuático. Colgante translúcido. Turquesa, azul profundo y verde agua, con un toque coral.
+
+En recuadros aparte, mostrar accesorios y efectos. Un delfín pequeño hecho de agua se apoya sobre su hombro. Mostrarlo aparte junto con el colgante y las gotas que flotan cerca de sus muñecas. Para Neblina, ilustrar una esfera de bruma. Para Ola, un arco de agua en abanico. Para Cárcel Acuática, una burbuja envolvente.
+
+Mostrar el arma por separado como accesorio visual del personaje. Escopeta de combate estilizada, cuerpo redondeado y acabado mate.

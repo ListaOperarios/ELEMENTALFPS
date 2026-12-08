@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18d4a911249e980459b40fbfd7ca3d4d, type: 3}
+  m_Name: "Ra\xEDces Curativas"
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Habilidad
+  datos:
+    nombre: "Ra\xEDces Curativas"
+    elemental: Brote
+    clase: Normal
+    cargasRonda: 2
+    costeDefinitivaPuntos: 0
+    comportamiento: "Cura un porcentaje de la vida m\xE1xima del receptor."
+    parametros:
+    - entidad: "Ra\xEDces Curativas"
+      clave: curacion_vida_maxima
+      unidad: '%'
+      estado: Prueba
+      valor: 25
+    - entidad: "Ra\xEDces Curativas"
+      clave: duracion_curacion
+      unidad: s
+      estado: Prueba
+      valor: 2
+    - entidad: "Ra\xEDces Curativas"
+      clave: alcance
+      unidad: m
+      estado: Prueba
+      valor: 12
+    pendientes:
+    - clave: intervalo_entre_usos
+      estado: PENDIENTE

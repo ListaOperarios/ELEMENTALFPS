@@ -1,0 +1,7 @@
+Voltio · Pistola pesada ficticia
+
+Crea una hoja de referencia visual para modelado 3D de este accesorio ficticio de ELEMENTALFPS. Usa la hoja de personaje adjunta, Voltio_csheet.jpeg, como referencia de paleta, materiales y estilo. Dibuja únicamente el accesorio.
+
+Silueta compacta y sólida, con paneles oscuros y acentos dorados y amarillo eléctrico a juego con la hoja de Voltio. Añade un brillo blanco cálido muy fino para conservar la lectura del contorno. Muestra las chispas en un detalle separado.
+
+Composición: vistas lateral, superior y frontal ortográficas, consistentes entre sí y a la misma escala, más una vista en tres cuartos. Usa fondo gris claro, luz uniforme, bordes legibles y espacio entre vistas. Mantén las formas exteriores estilizadas. Sin logotipos, cotas ni despiece interno.

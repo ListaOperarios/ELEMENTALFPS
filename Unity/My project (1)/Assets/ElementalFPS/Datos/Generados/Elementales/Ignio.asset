@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ce0ffd50f243a7449b0cdf237ab9fe9, type: 3}
+  m_Name: Ignio
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Elemental
+  datos:
+    nombre: Ignio
+    tipo: Fuego
+    rol: Asalto
+    arma: Ametralladora pesada
+    vitalidad: 7
+    vidaMaximaReferenciaPV: 905
+    versatilidad: 3
+    criticoPct: 5
+    habilidades:
+    - Llamarada
+    - Sobrecalentamiento
+    - "Fisi\xF3n"
+    interacciones: "Los cartuchos de Sobrecalentamiento se a\xF1aden temporalmente y se retira el sobrante sin usar al terminar. El disparo vuelve tras el enfriamiento. En Fisi\xF3n el centro ejecuta a enemigos al descubierto. Para aliados, el centro usa el da\xF1o intermedio como base y aplica la reducci\xF3n de da\xF1o aliado. El coste propio se liquida aparte. La rotura del escudo hace vulnerable a Ignio y la muerte cancela la detonaci\xF3n."
+  armaIncorporada: {fileID: 11400000, guid: ff3f15fdaa8b0c7499a472c7684e36a8, type: 2}
+  habilidades:
+  - {fileID: 11400000, guid: f65916ccb1eeb1c45932994b0927847a, type: 2}
+  - {fileID: 11400000, guid: 4b60652a01ba3e84cb4542b7e762c620, type: 2}
+  - {fileID: 11400000, guid: 7f269495d62cceb4882700d272e8571f, type: 2}

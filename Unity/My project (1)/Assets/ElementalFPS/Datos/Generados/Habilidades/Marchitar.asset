@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18d4a911249e980459b40fbfd7ca3d4d, type: 3}
+  m_Name: Marchitar
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Habilidad
+  datos:
+    nombre: Marchitar
+    elemental: Savia
+    clase: Definitiva
+    cargasRonda: 0
+    costeDefinitivaPuntos: 8
+    comportamiento: "La visi\xF3n continua habilita una marca visible para Savia. Puede moverse y disparar mientras observa. Al activar, avisa al rival y canaliza con el arma bajada. Perder visi\xF3n en cualquier fase reinicia el progreso. Si completa la canalizaci\xF3n, ejecuta."
+    parametros:
+    - entidad: Marchitar
+      clave: observacion_continua
+      unidad: s
+      estado: Prueba
+      valor: 3
+    - entidad: Marchitar
+      clave: canalizacion
+      unidad: s
+      estado: Prueba
+      valor: 1
+    - entidad: Marchitar
+      clave: alcance
+      unidad: m
+      estado: Prueba
+      valor: 25
+    pendientes: []

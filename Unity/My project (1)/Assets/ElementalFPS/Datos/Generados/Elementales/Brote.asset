@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ce0ffd50f243a7449b0cdf237ab9fe9, type: 3}
+  m_Name: Brote
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Elemental
+  datos:
+    nombre: Brote
+    tipo: Naturaleza
+    rol: Soporte
+    arma: "Pistola b\xE1sica"
+    vitalidad: 6
+    vidaMaximaReferenciaPV: 840
+    versatilidad: 6
+    criticoPct: 7
+    habilidades:
+    - "Ra\xEDces Curativas"
+    - "\xC1rbol de Sol"
+    - Florecer
+    interacciones: "Ra\xEDces Curativas y \xC1rbol de Sol seleccionan un aliado vivo visible cerca de la mira. Florecer necesita visi\xF3n del lugar de ca\xEDda y se interrumpe al morir Brote, al sufrir un estado que impida canalizar o al perder el alcance o la visi\xF3n."
+  armaIncorporada: {fileID: 11400000, guid: 20ddf1f87428a3f4eb1cfc313ff3117d, type: 2}
+  habilidades:
+  - {fileID: 11400000, guid: 9320f3c3f3d7457478f97a9d73f27fd0, type: 2}
+  - {fileID: 11400000, guid: 2cee01a65c4728a43b70631fc51fbd5f, type: 2}
+  - {fileID: 11400000, guid: a2a1a9c2ce0a3c1439bd99f74407c7d7, type: 2}

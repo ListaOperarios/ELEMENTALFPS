@@ -1,0 +1,28 @@
+Actúa como un game designer y documentalista técnico. Ya hemos conversado sobre las ideas de mi FPS elemental híbrido FPS + RPG para Unity. Ahora necesito que conviertas todo lo decidido en un Documento de Diseño (GDD) ordenado, que servirá como ÚNICA FUENTE DE VERDAD para el desarrollo.
+
+REGLAS
+- Usa solo lo que hemos acordado en esta conversación y en las tablas que te he pasado. No inventes nada.
+- Si algo está incompleto, ambiguo o contradictorio, no lo rellenes: ponlo en una sección final "PENDIENTE / A DECIDIR" con una pregunta concreta para cada punto.
+- Los datos numéricos (daño, cooldowns, porcentajes, costes) deben ir en tablas, con nombres de columna consistentes, para que se puedan convertir después a datos de Unity (ScriptableObjects o JSON).
+- Cada tabla debe llevar una breve explicación de cómo se interpreta.
+
+ESTRUCTURA DEL DOCUMENTO
+1. Visión general (resumen en pocas líneas, pilares del juego)
+2. Ambientación y tono
+3. Modos de juego y reglas de partida (2v2, 4v4, rondas, victoria)
+4. Sistema de tipos (tabla de ventajas/desventajas con porcentajes)
+5. Estadísticas (lista, definición, rangos, fórmulas de cálculo de daño, crítico, resistencia, etc.)
+6. Fase de compra y economía (flujo, costes, límites, tabla de mejoras)
+7. Elementales (una ficha por personaje: tipo, rol, estadísticas base, arma incorporada, los 3 ataques especiales)
+8. Tabla maestra de armas
+9. Tabla maestra de habilidades
+10. Interfaz y flujo del jugador (menús, HUD, fase de compra)
+11. Requisitos técnicos conocidos (multijugador, plataforma, etc.)
+12. PENDIENTE / A DECIDIR
+13. Glosario (términos y nombres oficiales, para usar siempre los mismos en el código)
+
+Al terminar, añade:
+- Una lista de posibles inconsistencias o riesgos de balance que hayas detectado.
+- Un resumen de máximo 10 líneas del juego, para pegarlo al inicio de futuras conversaciones.
+
+Entrégamelo en formato Markdown.

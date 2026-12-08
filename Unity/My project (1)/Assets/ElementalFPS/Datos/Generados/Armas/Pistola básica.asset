@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ad975cf555b12440b46d806f7f7f742, type: 3}
+  m_Name: "Pistola b\xE1sica"
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Arma
+  datos:
+    nombre: "Pistola b\xE1sica"
+    elemental: Brote
+    danioBasePV: 122
+    cadenciaDisparosS: 5.5
+    apuntadoS: 0.16
+    recargaS: 1.45
+    alcanceOptimoM: 17
+    cargadorDisparos: 14
+    reservaDisparos: 56
+    tieneMultiplicadorCabeza: 1
+    multiplicadorCabeza: 1.7
+    parametros: []
+    pendientes:
+    - clave: dispersion
+      estado: PENDIENTE
+    - clave: retroceso
+      estado: PENDIENTE

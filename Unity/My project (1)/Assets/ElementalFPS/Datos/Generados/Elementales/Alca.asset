@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ce0ffd50f243a7449b0cdf237ab9fe9, type: 3}
+  m_Name: Alca
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Elemental
+  datos:
+    nombre: Alca
+    tipo: Agua
+    rol: Escaramuzador
+    arma: Subfusil
+    vitalidad: 4
+    vidaMaximaReferenciaPV: 710
+    versatilidad: 9
+    criticoPct: 5
+    habilidades:
+    - "Paso Acu\xE1tico"
+    - "Embestida Acu\xE1tica"
+    - Cuerpo Gaseoso
+    interacciones: "Cuerpo Gaseoso registra posiciones v\xE1lidas recorridas por el personaje, separadas por la distancia de la tabla. Presenta hasta el m\xE1ximo fijado y descarta puntos ocupados o inv\xE1lidos al confirmar. Sin punto v\xE1lido o con elecci\xF3n caducada, se mantiene la baja. El reloj de elecci\xF3n comienza al caer."
+  armaIncorporada: {fileID: 11400000, guid: 000af4f0d1c261847a8385af8e969d42, type: 2}
+  habilidades:
+  - {fileID: 11400000, guid: 2029c4841d924e54ab05640bc7164a4e, type: 2}
+  - {fileID: 11400000, guid: d87daff022e08204dbe31385dff8ca4d, type: 2}
+  - {fileID: 11400000, guid: aef9d2a3c0e7e0241bfc391dd6237f72, type: 2}

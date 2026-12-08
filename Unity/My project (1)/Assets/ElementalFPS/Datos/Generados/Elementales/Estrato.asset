@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ce0ffd50f243a7449b0cdf237ab9fe9, type: 3}
+  m_Name: Estrato
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Elemental
+  datos:
+    nombre: Estrato
+    tipo: Tierra
+    rol: Tiradora
+    arma: Rifle de tirador
+    vitalidad: 4
+    vidaMaximaReferenciaPV: 710
+    versatilidad: 5
+    criticoPct: 10
+    habilidades:
+    - Piedra en el Camino
+    - Ojo en la Tierra
+    - "Ca\xF1\xF3n de Roca"
+    interacciones: "Si dos blancos empatan en distancia a la mira, Piedra en el Camino mantiene la selecci\xF3n previa mientras siga siendo v\xE1lida. Ojo en la Tierra muestra la vista a Estrato y comparte con el equipo la \xFAltima posici\xF3n vista, sin seguimiento tras cobertura. Ca\xF1\xF3n de Roca solo atraviesa superficies marcadas como penetrables por el mapa y dentro del espesor permitido."
+  armaIncorporada: {fileID: 11400000, guid: eb28baac4af09734097074d8e364bf77, type: 2}
+  habilidades:
+  - {fileID: 11400000, guid: 836e7de7adc227a4aa8fe2113ec88311, type: 2}
+  - {fileID: 11400000, guid: 7475447294cf81848914aada46dfd881, type: 2}
+  - {fileID: 11400000, guid: 7c5b1c24397b90f45990abe5c57e5f36, type: 2}

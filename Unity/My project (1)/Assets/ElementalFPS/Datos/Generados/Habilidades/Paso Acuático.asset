@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18d4a911249e980459b40fbfd7ca3d4d, type: 3}
+  m_Name: "Paso Acu\xE1tico"
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Habilidad
+  datos:
+    nombre: "Paso Acu\xE1tico"
+    elemental: Alca
+    clase: Normal
+    cargasRonda: 2
+    costeDefinitivaPuntos: 0
+    comportamiento: Carrera acelerada sobre agua que amortigua las pisadas. Solo se oye de cerca o con poco ruido ambiente.
+    parametros:
+    - entidad: "Paso Acu\xE1tico"
+      clave: duracion
+      unidad: s
+      estado: Prueba
+      valor: 2
+    - entidad: "Paso Acu\xE1tico"
+      clave: velocidad_adicional
+      unidad: '%'
+      estado: Prueba
+      valor: 18
+    - entidad: "Paso Acu\xE1tico"
+      clave: radio_audible_maximo
+      unidad: m
+      estado: Prueba
+      valor: 4
+    pendientes:
+    - clave: intervalo_entre_usos
+      estado: PENDIENTE

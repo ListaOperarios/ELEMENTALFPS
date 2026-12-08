@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18d4a911249e980459b40fbfd7ca3d4d, type: 3}
+  m_Name: "F\xE9nix"
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Habilidad
+  datos:
+    nombre: "F\xE9nix"
+    elemental: Averno
+    clase: Normal
+    cargasRonda: 1
+    costeDefinitivaPuntos: 0
+    comportamiento: Controla el ave y ve desde ella. Deja un rastro de fuego mientras el cuerpo de Averno queda expuesto.
+    parametros:
+    - entidad: "F\xE9nix"
+      clave: duracion_control_maxima
+      unidad: s
+      estado: Prueba
+      valor: 4
+    - entidad: "F\xE9nix"
+      clave: radio_rastro
+      unidad: m
+      estado: Prueba
+      valor: 1.1
+    - entidad: "F\xE9nix"
+      clave: duracion_rastro
+      unidad: s
+      estado: Prueba
+      valor: 2.5
+    - entidad: "F\xE9nix"
+      clave: "da\xF1o_por_pulso"
+      unidad: PV
+      estado: Prueba
+      valor: 25
+    - entidad: "F\xE9nix"
+      clave: resistencia
+      unidad: PV
+      estado: Prueba
+      valor: 120
+    - entidad: "F\xE9nix"
+      clave: velocidad
+      unidad: m/s
+      estado: Prueba
+      valor: 8
+    - entidad: Fuego de Averno
+      clave: intervalo_pulso
+      unidad: s
+      estado: Prueba
+      valor: 0.5
+    pendientes: []

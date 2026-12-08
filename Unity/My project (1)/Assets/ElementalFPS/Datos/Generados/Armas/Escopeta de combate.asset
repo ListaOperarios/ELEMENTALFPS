@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ad975cf555b12440b46d806f7f7f742, type: 3}
+  m_Name: Escopeta de combate
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Arma
+  datos:
+    nombre: Escopeta de combate
+    elemental: Prisma
+    danioBasePV: 36
+    cadenciaDisparosS: 2
+    apuntadoS: 0.26
+    recargaS: 2.4
+    alcanceOptimoM: 12
+    cargadorDisparos: 8
+    reservaDisparos: 32
+    tieneMultiplicadorCabeza: 1
+    multiplicadorCabeza: 1.35
+    parametros:
+    - entidad: Escopeta de combate
+      clave: perdigones
+      unidad: por disparo
+      estado: Prueba
+      valor: 8
+    - entidad: Escopeta de combate
+      clave: "da\xF1o_corporal_total_optimo"
+      unidad: PV
+      estado: Prueba
+      valor: 288
+    pendientes:
+    - clave: dispersion
+      estado: PENDIENTE
+    - clave: retroceso
+      estado: PENDIENTE

@@ -1,0 +1,9 @@
+Rebob · Rayo · Hostigador
+
+Hoja de diseño de personaje original para ELEMENTALFPS, un FPS competitivo estilizado. Mostrar al mismo personaje de cuerpo entero en vistas ortográficas frontal, lateral y trasera, más una vista en tres cuartos. Usar pose neutra en las vistas ortográficas, misma escala, silueta, facciones y ropa en todas ellas. Dejar visibles manos y calzado. Fondo gris claro, luz uniforme, bordes claros, sin texto ni logotipos. Estética apta para adolescentes.
+
+Chico de actitud chulesca y ropa adolescente noventera. Cortavientos ancho con bloques morados y verdes, pantalones holgados, zapatillas gruesas y auriculares de diadema. Media sonrisa y postura ladeada. Añadir un reproductor de casete en el cinturón.
+
+En recuadros aparte, mostrar accesorios y efectos. Representar velocidad con tela arrastrada y estelas cortas de color. Retroceso deja un doble con leve desfase de color e Hipertiempo muestra una secuencia breve de siluetas mientras corre. Las poses deben seguir siendo legibles.
+
+Mostrar el arma por separado como accesorio visual del personaje. Rifle semiautomático ficticio, ligero y de formas angulosas.

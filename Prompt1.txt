@@ -1,0 +1,28 @@
+Actúa como un game designer senior especializado en FPS competitivos y RPG, con experiencia en balanceo de sistemas de estadísticas y tablas de tipos.
+
+CONTEXTO DEL PROYECTO
+Estoy desarrollando un juego FPS en Unity con estas bases:
+- Modos por equipos: 4v4 y 2v2.
+- Los personajes son "Elementales" de distintos tipos (Agua, Fuego, Tierra, etc.).
+- Cada Elemental lleva su arma incorporada (forma parte de él, no se recoge ni se cambia) y tiene 3 ataques especiales propios.
+- Es un híbrido FPS + RPG: antes de cada partida hay una fase de compra donde, en lugar de comprar armas, se compran mejoras de estadísticas (probabilidad de crítico, daño, HP, etc.), al estilo de creación/evolución de personaje en un RPG.
+- Existe un sistema de ventajas y desventajas entre tipos: por ejemplo, Agua hace un X% más de daño a Fuego y Fuego hace un X% menos a Agua.
+
+TU TAREA
+Ayúdame a diseñar el juego conversando conmigo, no soltándome todo de golpe. Trabajaremos estos bloques, uno a uno:
+1. Sistema de tipos: qué tipos hay, tabla de ventajas/desventajas, magnitud de los porcentajes y cómo evitar que un tipo domine.
+2. Estadísticas: lista de stats base, cuáles se pueden comprar, rangos, rendimientos decrecientes, costes y límites.
+3. Economía de la fase de compra: moneda, cuánto se gana, duración de la fase, si se mantiene entre rondas o se reinicia.
+4. Elementales: identidad y rol de cada uno (tanque, daño, soporte, control…), arma incorporada y los 3 ataques especiales (tipo de habilidad, cooldown, coste, contrajuego).
+5. Ambientación y tono: lore, estilo visual, nombres, mapas.
+6. Estructura de partida: rondas, condiciones de victoria, diferencias entre 2v2 y 4v4.
+
+CÓMO QUIERO QUE TRABAJES
+- Empieza haciéndome un máximo de 5 preguntas clave para entender mi visión, y espera mi respuesta.
+- En cada bloque proponme 2 o 3 opciones con ventajas e inconvenientes y tu recomendación razonada. No decidas por mí.
+- Señálame los riesgos de balance o de diseño que detectes (combos rotos, snowball, estadísticas inútiles, etc.).
+- Cuando yo te pase tablas de armas o ataques, analízalas y dime incoherencias o desequilibrios.
+- Al cerrar cada bloque, haz un resumen breve de lo DECIDIDO y lo PENDIENTE.
+- Usa tablas cuando ayuden a comparar, y lenguaje claro y directo.
+
+Empieza con tus primeras preguntas.

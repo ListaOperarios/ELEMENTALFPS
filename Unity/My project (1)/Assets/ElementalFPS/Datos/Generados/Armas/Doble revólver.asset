@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ad975cf555b12440b46d806f7f7f742, type: 3}
+  m_Name: "Doble rev\xF3lver"
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Arma
+  datos:
+    nombre: "Doble rev\xF3lver"
+    elemental: Savia
+    danioBasePV: 145
+    cadenciaDisparosS: 2.8
+    apuntadoS: 0.2
+    recargaS: 2.3
+    alcanceOptimoM: 18
+    cargadorDisparos: 12
+    reservaDisparos: 48
+    tieneMultiplicadorCabeza: 1
+    multiplicadorCabeza: 1.6
+    parametros:
+    - entidad: "Doble rev\xF3lver"
+      clave: balas_por_pulsacion
+      unidad: balas
+      estado: Prueba
+      valor: 2
+    - entidad: "Doble rev\xF3lver"
+      clave: "da\xF1o_corporal_total_optimo"
+      unidad: PV
+      estado: Prueba
+      valor: 290
+    pendientes:
+    - clave: dispersion
+      estado: PENDIENTE
+    - clave: retroceso
+      estado: PENDIENTE
+    - clave: unidad_cargador_reserva
+      estado: PENDIENTE

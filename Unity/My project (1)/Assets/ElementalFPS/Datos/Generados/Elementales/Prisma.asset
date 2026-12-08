@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ce0ffd50f243a7449b0cdf237ab9fe9, type: 3}
+  m_Name: Prisma
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Elemental
+  datos:
+    nombre: Prisma
+    tipo: Agua
+    rol: Protectora
+    arma: Escopeta de combate
+    vitalidad: 6
+    vidaMaximaReferenciaPV: 840
+    versatilidad: 5
+    criticoPct: 6
+    habilidades:
+    - Neblina
+    - Ola
+    - "C\xE1rcel Acu\xE1tica"
+    interacciones: "Ola colocada persiste hasta dispararse, romperse o acabar la ronda. C\xE1rcel Acu\xE1tica fija el reloj al cerrar, admite disparos desde dentro y solo recibe da\xF1o de compa\xF1eros de los cautivos desde fuera. Si un cautivo muere por otra fuente, el reloj del otro se mantiene. Si se rompe la burbuja, salen los supervivientes."
+  armaIncorporada: {fileID: 11400000, guid: bf355f303e623d04389ac7d8f1f2e1ce, type: 2}
+  habilidades:
+  - {fileID: 11400000, guid: 79daa6a59eef1944bbb2f0d844656e01, type: 2}
+  - {fileID: 11400000, guid: 7b9c36fa66a77fc4e83e0e2bf175d143, type: 2}
+  - {fileID: 11400000, guid: a827ac2f364810c4791fcb3fac84667f, type: 2}

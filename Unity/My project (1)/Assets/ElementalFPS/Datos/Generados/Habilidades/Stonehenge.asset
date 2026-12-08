@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18d4a911249e980459b40fbfd7ca3d4d, type: 3}
+  m_Name: Stonehenge
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Habilidad
+  datos:
+    nombre: Stonehenge
+    elemental: Monolito
+    clase: Normal
+    cargasRonda: 1
+    costeDefinitivaPuntos: 0
+    comportamiento: Crea piedras que forman un muro y pueden romperse por separado.
+    parametros:
+    - entidad: Stonehenge
+      clave: bloques
+      unidad: bloques
+      estado: Prueba
+      valor: 3
+    - entidad: Stonehenge
+      clave: alcance_colocacion
+      unidad: m
+      estado: Prueba
+      valor: 10
+    - entidad: Stonehenge
+      clave: ancho_por_bloque
+      unidad: m
+      estado: Prueba
+      valor: 1.5
+    - entidad: Stonehenge
+      clave: altura_por_bloque
+      unidad: m
+      estado: Prueba
+      valor: 2.25
+    - entidad: Stonehenge
+      clave: profundidad_por_bloque
+      unidad: m
+      estado: Prueba
+      valor: 0.7
+    - entidad: Stonehenge
+      clave: duracion
+      unidad: s
+      estado: Prueba
+      valor: 12
+    - entidad: Stonehenge
+      clave: resistencia_por_bloque
+      unidad: PV
+      estado: Prueba
+      valor: 320
+    pendientes: []

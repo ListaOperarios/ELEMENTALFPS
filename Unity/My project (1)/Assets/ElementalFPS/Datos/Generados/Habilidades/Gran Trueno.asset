@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18d4a911249e980459b40fbfd7ca3d4d, type: 3}
+  m_Name: Gran Trueno
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Habilidad
+  datos:
+    nombre: Gran Trueno
+    elemental: Voltio
+    clase: Definitiva
+    cargasRonda: 0
+    costeDefinitivaPuntos: 7
+    comportamiento: "Marca en minimapa una zona grande con aviso breve. Paraliza y vac\xEDa el cargador actual de todos los personajes dentro, incluidos usuario y aliados. Conserva la munici\xF3n de reserva. Puede usarse desde el inicio de la fase activa."
+    parametros:
+    - entidad: Gran Trueno
+      clave: aviso
+      unidad: s
+      estado: Prueba
+      valor: 0.6
+    - entidad: Gran Trueno
+      clave: paralisis
+      unidad: s
+      estado: Prueba
+      valor: 2.5
+    - entidad: Gran Trueno
+      clave: alcance_marcado
+      unidad: m
+      estado: Prueba
+      valor: 32
+    - entidad: Gran Trueno
+      clave: radio
+      unidad: m
+      estado: Prueba
+      valor: 5.5
+    pendientes: []

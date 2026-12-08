@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18d4a911249e980459b40fbfd7ca3d4d, type: 3}
+  m_Name: Ola
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Habilidad
+  datos:
+    nombre: Ola
+    elemental: Prisma
+    clase: Normal
+    cargasRonda: 1
+    costeDefinitivaPuntos: 0
+    comportamiento: "Ola en cono que ralentiza y enturbia la visi\xF3n. Puede dispararse o dejarse colocada para activaci\xF3n remota. La versi\xF3n colocada es destructible en beta."
+    parametros:
+    - entidad: Ola
+      clave: duracion_estados
+      unidad: s
+      estado: Prueba
+      valor: 2
+    - entidad: Ola
+      clave: alcance
+      unidad: m
+      estado: Prueba
+      valor: 10
+    - entidad: Ola
+      clave: angulo_total_cono
+      unidad: grados
+      estado: Prueba
+      valor: 65
+    - entidad: Ola
+      clave: ralentizacion
+      unidad: '%'
+      estado: Prueba
+      valor: 25
+    - entidad: Ola
+      clave: resistencia_trampa
+      unidad: PV
+      estado: Prueba
+      valor: 140
+    - entidad: Ola
+      clave: tiempo_colocacion
+      unidad: s
+      estado: Prueba
+      valor: 0.5
+    pendientes: []

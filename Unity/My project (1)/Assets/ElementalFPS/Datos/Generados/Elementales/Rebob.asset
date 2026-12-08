@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ce0ffd50f243a7449b0cdf237ab9fe9, type: 3}
+  m_Name: Rebob
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Elemental
+  datos:
+    nombre: Rebob
+    tipo: Rayo
+    rol: Hostigador
+    arma: "Rifle semiautom\xE1tico"
+    vitalidad: 3
+    vidaMaximaReferenciaPV: 645
+    versatilidad: 10
+    criticoPct: 8
+    habilidades:
+    - "Manos R\xE1pidas"
+    - Retroceso
+    - Hipertiempo
+    interacciones: "El doble solo se mueve y observa. La estela visual lo distingue y el cuerpo real conserva su exposici\xF3n. Hipertiempo consume una esquiva al evitar un disparo que habr\xEDa impactado mientras corre. En una escopeta, los perdigones de un mismo disparo consumen una sola esquiva. Los da\xF1os de \xE1rea pueden alcanzarle."
+  armaIncorporada: {fileID: 11400000, guid: 3ade7ef493be1c140be86090f99cdd17, type: 2}
+  habilidades:
+  - {fileID: 11400000, guid: 601e426895f1e8b41b1d1ec72ed0a71b, type: 2}
+  - {fileID: 11400000, guid: 73dad182e75791044af9e3f63827944f, type: 2}
+  - {fileID: 11400000, guid: 3621fb08438bbd940a1a07a7b2eebfc5, type: 2}

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ad975cf555b12440b46d806f7f7f742, type: 3}
+  m_Name: Subfusil
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Arma
+  datos:
+    nombre: Subfusil
+    elemental: Alca
+    danioBasePV: 94
+    cadenciaDisparosS: 12
+    apuntadoS: 0.2
+    recargaS: 1.8
+    alcanceOptimoM: 14
+    cargadorDisparos: 28
+    reservaDisparos: 112
+    tieneMultiplicadorCabeza: 1
+    multiplicadorCabeza: 1.6
+    parametros: []
+    pendientes:
+    - clave: dispersion
+      estado: PENDIENTE
+    - clave: retroceso
+      estado: PENDIENTE

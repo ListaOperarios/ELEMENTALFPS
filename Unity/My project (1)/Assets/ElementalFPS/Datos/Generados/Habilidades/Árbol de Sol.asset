@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18d4a911249e980459b40fbfd7ca3d4d, type: 3}
+  m_Name: "\xC1rbol de Sol"
+  m_EditorClassIdentifier: Assembly-CSharp::ElementalFPS.Datos.Habilidad
+  datos:
+    nombre: "\xC1rbol de Sol"
+    elemental: Brote
+    clase: Normal
+    cargasRonda: 1
+    costeDefinitivaPuntos: 0
+    comportamiento: "Envuelve al aliado, lo escuda y regenera vida. El \xE1rbol puede romperse."
+    parametros:
+    - entidad: "\xC1rbol de Sol"
+      clave: escudo_vida_maxima
+      unidad: '%'
+      estado: Prueba
+      valor: 25
+    - entidad: "\xC1rbol de Sol"
+      clave: regeneracion_vida_maxima_maxima
+      unidad: '%'
+      estado: Prueba
+      valor: 20
+    - entidad: "\xC1rbol de Sol"
+      clave: alcance
+      unidad: m
+      estado: Prueba
+      valor: 12
+    - entidad: "\xC1rbol de Sol"
+      clave: duracion
+      unidad: s
+      estado: Prueba
+      valor: 5
+    - entidad: "\xC1rbol de Sol"
+      clave: resistencia
+      unidad: PV
+      estado: Prueba
+      valor: 260
+    pendientes: []
