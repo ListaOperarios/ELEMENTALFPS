@@ -1,0 +1,9 @@
+Averno · Fuego · Control
+
+Hoja de diseño de personaje original para ELEMENTALFPS, un FPS competitivo estilizado. Mostrar al mismo personaje de cuerpo entero en vistas ortográficas frontal, lateral y trasera, más una vista en tres cuartos. Usar pose neutra en las vistas ortográficas, misma escala, silueta, facciones y ropa en todas ellas. Dejar visibles manos y calzado. Fondo gris claro, luz uniforme, bordes claros, sin texto ni logotipos. Estética apta para adolescentes.
+
+Motero punk de sonrisa torcida. Chaqueta de cuero gastada, camiseta con un diablillo dibujado, collar de cadena, anillos y parches geométricos con motivos de cuernos y colas. Una hilera de pinchos oscuros sustituye al pelo. Paleta negra, burdeos y latón.
+
+En recuadros aparte, mostrar accesorios y efectos. Mostrar la botella de Cóctel del Diablo, el pequeño Fénix apoyado en el guante y el disco de Gran Sol detrás de su espalda. Concentrar las llamas en esos elementos para que la ropa y la cara sigan visibles.
+
+Mostrar el arma por separado como accesorio visual del personaje. Lanzagranadas ficticio, ancho y con correa cruzada. Diseño visual de videojuego.

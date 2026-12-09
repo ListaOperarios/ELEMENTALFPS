@@ -1,0 +1,7 @@
+Averno · Lanzagranadas ficticio
+
+Crea una hoja de referencia visual para modelado 3D de este accesorio ficticio de ELEMENTALFPS. Usa la hoja de personaje adjunta, Averno_csheet.jpeg, como referencia de paleta, materiales y estilo. Dibuja únicamente el accesorio.
+
+Silueta ancha y contundente, carcasa carbón con paneles burdeos y ribetes de latón envejecido. Añade un pequeño emblema de cuernos y una correa de cuero oscuro para conectar con el atuendo motero punk. En la variante activa, un brillo naranja suave recorre el emblema.
+
+Composición: vistas lateral, superior y frontal ortográficas, consistentes entre sí y a la misma escala, más una vista en tres cuartos. Usa fondo gris claro, luz uniforme, bordes legibles y espacio entre vistas. Mantén las formas exteriores estilizadas. Sin logotipos, cotas ni despiece interno.

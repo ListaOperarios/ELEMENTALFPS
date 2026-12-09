@@ -1,0 +1,9 @@
+Ignio · Fuego · Asalto
+
+Hoja de diseño de personaje original para ELEMENTALFPS, un FPS competitivo estilizado. Mostrar al mismo personaje de cuerpo entero en vistas ortográficas frontal, lateral y trasera, más una vista en tres cuartos. Usar pose neutra en las vistas ortográficas, misma escala, silueta, facciones y ropa en todas ellas. Dejar visibles manos y calzado. Fondo gris claro, luz uniforme, bordes claros, sin texto ni logotipos. Estética apta para adolescentes.
+
+Chico negro, atlético, de rostro visible y expresión concentrada. Uniforme de soldado en gris carbón y verde apagado, guantes gruesos y botas de campaña. Pelo corto. La silueta militar se mantiene al activar el fuego.
+
+En recuadros aparte, mostrar accesorios y efectos. Mostrar costuras que brillan en naranja y llamas que salen de hombros y antebrazos. Llamarada concentra calor en línea recta. Sobrecalentamiento ilumina el arma. Para Fisión, dibujar el escudo alrededor de Ignio durante la carga, con grietas luminosas.
+
+Mostrar el arma por separado como accesorio visual del personaje. Ametralladora pesada ficticia de aspecto industrial, con detalle naranja incandescente en su variante activa.
