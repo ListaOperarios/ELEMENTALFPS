@@ -1,0 +1,9 @@
+Monolito · Tierra · Tanque
+
+Hoja de diseño de personaje original para ELEMENTALFPS, un FPS competitivo estilizado. Mostrar al mismo personaje de cuerpo entero en vistas ortográficas frontal, lateral y trasera, más una vista en tres cuartos. Usar pose neutra en las vistas ortográficas, misma escala, silueta, facciones y ropa en todas ellas. Dejar visibles manos y calzado. Fondo gris claro, luz uniforme, bordes claros, sin texto ni logotipos. Estética apta para adolescentes.
+
+Hombre adulto fornido, hombros anchos, postura estable y torso descubierto. Indumentaria de inspiración mexica con textiles de cenefas geométricas, sandalias y cuentas de piedra verde. Tatuajes geométricos de piedra en hombros, pecho y brazos. Paleta de basalto, jade y arcilla roja.
+
+En recuadros aparte, mostrar accesorios y efectos. Mostrar los tejidos y los tatuajes en detalle. En Gólem, las mismas marcas aparecen como surcos entre placas de roca. Añadir una miniatura de los bloques de Stonehenge y del Tótem.
+
+Mostrar el arma por separado como accesorio visual del personaje. Minigun ficticia pesada, de silueta rotatoria y acabado pétreo-industrial.

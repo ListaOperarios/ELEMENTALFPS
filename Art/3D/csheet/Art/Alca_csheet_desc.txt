@@ -1,0 +1,9 @@
+Alca · Agua · Escaramuzador
+
+Hoja de diseño de personaje original para ELEMENTALFPS, un FPS competitivo estilizado. Mostrar al mismo personaje de cuerpo entero en vistas ortográficas frontal, lateral y trasera, más una vista en tres cuartos. Usar pose neutra en las vistas ortográficas, misma escala, silueta, facciones y ropa en todas ellas. Dejar visibles manos y calzado. Fondo gris claro, luz uniforme, bordes claros, sin texto ni logotipos. Estética apta para adolescentes.
+
+Figura ninja andrógina de postura baja y recogida. Traje de neopreno negro y azul petróleo, capucha ceñida y botas flexibles. Rostro cubierto con máscara inspirada en el alca torda, con pico corto, franja marfil estrecha y visor oscuro. Mantener el anonimato en todas las vistas.
+
+En recuadros aparte, mostrar accesorios y efectos. Detalle de la máscara y del neopreno. En Paso Acuático, película de agua bajo las suelas con salpicaduras discretas. En Embestida Acuática, envoltura transparente alrededor del cuerpo. Para Cuerpo Gaseoso, silueta que se disuelve en vapor.
+
+Mostrar el arma por separado como accesorio visual del personaje. Subfusil compacto y estilizado, con acabado oscuro.
